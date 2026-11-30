@@ -57,7 +57,8 @@
     "clip_01M8MJF5DENSEB33SVJ3SQPQ0X",
     "clip_01M8MDJPE54W5AG6Q57HDGBRW2",
     "clip_01M8MQ9R3JFPB7BFEZT55EDB1F",
-    "clip_01M8MMHX7GSGNFRKBYF6D6KJP8"
+    "clip_01M8MMHX7GSGNFRKBYF6D6KJP8",
+    "clip_01M8NE8Y3NGZCN40H8Z7AAWJDQ"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -117,7 +118,8 @@
     "clip_01M8MJF5DENSEB33SVJ3SQPQ0X",
     "clip_01M8MDJPE54W5AG6Q57HDGBRW2",
     "clip_01M8MQ9R3JFPB7BFEZT55EDB1F",
-    "clip_01M8MMHX7GSGNFRKBYF6D6KJP8"
+    "clip_01M8MMHX7GSGNFRKBYF6D6KJP8",
+    "clip_01M8NE8Y3NGZCN40H8Z7AAWJDQ"
   ],
   "daily_dispatch": {
     "2026-11-23": 10,
@@ -126,53 +128,21 @@
     "2026-11-26": 8,
     "2026-11-27": 4,
     "2026-11-28": 10,
-    "2026-11-29": 7
+    "2026-11-29": 7,
+    "2026-11-30": 1
   },
   "last_batch": [
     {
-      "id": "clip_01M8MJF5DENSEB33SVJ3SQPQ0X",
+      "id": "clip_01M8NE8Y3NGZCN40H8Z7AAWJDQ",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01M8MJF5DENSEB33SVJ3SQPQ0X",
-      "views": 5,
-      "timestamp": 1795986834,
-      "duration_seconds": 131.0,
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M8MDJPE54W5AG6Q57HDGBRW2",
-      "channel": "gabepeixe",
-      "url": "https://kick.com/gabepeixe/clips/clip_01M8MDJPE54W5AG6Q57HDGBRW2",
-      "views": 10,
-      "timestamp": 1795981692,
-      "duration_seconds": 91.0,
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M8MQ9R3JFPB7BFEZT55EDB1F",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01M8MQ9R3JFPB7BFEZT55EDB1F",
-      "views": 0,
-      "timestamp": 1795991862,
-      "duration_seconds": 36.0,
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M8MMHX7GSGNFRKBYF6D6KJP8",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01M8MMHX7GSGNFRKBYF6D6KJP8",
-      "views": 6,
-      "timestamp": 1795989013,
-      "duration_seconds": 30.0,
+      "url": "https://kick.com/allanstag/clips/clip_01M8NE8Y3NGZCN40H8Z7AAWJDQ",
+      "views": 4,
+      "timestamp": 1796015979,
+      "duration_seconds": 23.0,
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1795992115
+  "last_batch_at": 1796027114
 }
