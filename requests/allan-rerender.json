@@ -1,9 +1,9 @@
 {
   "requested_by": "Corteszinsbr - revisão manual",
   "creator": "allanstag",
-  "url": "https://kick.com/allanstag/clips/clip_01M8549EKAG33D916X1PRHFRFF",
-  "purpose": "Reeditar corte com webcam validada; nao publicar automaticamente",
+  "url": "https://kick.com/allanstag/clips/clip_01M985RKR7Y0D819CC92FFQKP4",
+  "purpose": "Teste manual do novo template, sem publicar",
   "approved_for_review": true,
-  "retry_reason": "Reexecutar apos incluir config/approval_rules.json ausente",
-  "retry_number": 1
+  "retry_reason": "Validar correção dos testes de regressão e renderização",
+  "retry_number": 2
 }
