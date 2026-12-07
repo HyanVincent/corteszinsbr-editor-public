@@ -105,7 +105,7 @@ def energy_per_second(wav: Path) -> list[float]:
     return levels
 
 
-def transcribe(wav: Path, model: str = "tiny") -> list[dict]:
+def transcribe(wav: Path, model: str = "small") -> list[dict]:
     try:
         from faster_whisper import WhisperModel
     except ImportError:
