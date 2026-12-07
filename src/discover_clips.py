@@ -20,6 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 CHANNELS = [x["slug"] for x in json.loads(
     (ROOT / "config" / "channels.json").read_text(encoding="utf-8")
 )["creators"]]
+if os.environ.get("CORTESZINSBR_ACTIVE_CHANNELS"):
+    requested = set(os.environ["CORTESZINSBR_ACTIVE_CHANNELS"].split(","))
+    CHANNELS = [slug for slug in CHANNELS if slug in requested]
 CLIP_RE = re.compile(r"^clip_[a-zA-Z0-9]{12,64}$")
 
 
