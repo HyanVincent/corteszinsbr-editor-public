@@ -110,7 +110,10 @@
     "clip_01M97MDC76TS49Z6QDH6G6VXQV",
     "clip_01M97DP1VPCRF64FS8RXT7CQN4",
     "clip_01M97Q99G6WXQMCEK9F85M283G",
-    "clip_01M97D2DW35RZVXVVQ3XBDHV8Y"
+    "clip_01M97D2DW35RZVXVVQ3XBDHV8Y",
+    "clip_01M985RKR7Y0D819CC92FFQKP4",
+    "clip_01M9814GW4DDAVT5BWDRA5BHF6",
+    "clip_01M97WKYG18F13J7DET8Q3F8RM"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -223,7 +226,10 @@
     "clip_01M97MDC76TS49Z6QDH6G6VXQV",
     "clip_01M97DP1VPCRF64FS8RXT7CQN4",
     "clip_01M97Q99G6WXQMCEK9F85M283G",
-    "clip_01M97D2DW35RZVXVVQ3XBDHV8Y"
+    "clip_01M97D2DW35RZVXVVQ3XBDHV8Y",
+    "clip_01M985RKR7Y0D819CC92FFQKP4",
+    "clip_01M9814GW4DDAVT5BWDRA5BHF6",
+    "clip_01M97WKYG18F13J7DET8Q3F8RM"
   ],
   "daily_dispatch": {
     "2026-11-24": 9,
@@ -239,53 +245,42 @@
     "2026-12-04": 9,
     "2026-12-05": 12,
     "2026-12-06": 7,
-    "2026-12-07": 4
+    "2026-12-07": 7
   },
   "last_batch": [
     {
-      "id": "clip_01M97MDC76TS49Z6QDH6G6VXQV",
+      "id": "clip_01M985RKR7Y0D819CC92FFQKP4",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01M97MDC76TS49Z6QDH6G6VXQV",
-      "views": 8,
-      "timestamp": 1796626387,
-      "duration_seconds": 40.0,
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M97DP1VPCRF64FS8RXT7CQN4",
-      "channel": "gabepeixe",
-      "url": "https://kick.com/gabepeixe/clips/clip_01M97DP1VPCRF64FS8RXT7CQN4",
+      "url": "https://kick.com/allanstag/clips/clip_01M985RKR7Y0D819CC92FFQKP4",
       "views": 4,
-      "timestamp": 1796619328,
-      "duration_seconds": 30.0,
+      "timestamp": 1796644657,
+      "duration_seconds": 56.0,
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01M97Q99G6WXQMCEK9F85M283G",
+      "id": "clip_01M9814GW4DDAVT5BWDRA5BHF6",
       "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01M97Q99G6WXQMCEK9F85M283G",
-      "views": 3,
-      "timestamp": 1796629455,
-      "duration_seconds": 68.0,
+      "url": "https://kick.com/brabox/clips/clip_01M9814GW4DDAVT5BWDRA5BHF6",
+      "views": 8,
+      "timestamp": 1796639724,
+      "duration_seconds": 128.0,
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01M97D2DW35RZVXVVQ3XBDHV8Y",
+      "id": "clip_01M97WKYG18F13J7DET8Q3F8RM",
       "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01M97D2DW35RZVXVVQ3XBDHV8Y",
+      "url": "https://kick.com/coringa/clips/clip_01M97WKYG18F13J7DET8Q3F8RM",
       "views": 11,
-      "timestamp": 1796618679,
-      "duration_seconds": 52.0,
+      "timestamp": 1796635089,
+      "duration_seconds": 46.0,
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1796631288
+  "last_batch_at": 1796646178
 }
