@@ -25,13 +25,13 @@ HISTORY = ROOT / "data" / "discovery_seen.json"
 TIMEZONE = ZoneInfo("America/Sao_Paulo")
 LOOKBACK_SECONDS = 3600
 LIST_LIMIT = 100
-DEFAULT_DAILY_CAP = 12
+DEFAULT_DAILY_CAP = 18
 GTA_CATEGORY = re.compile(r"^(?:grand theft auto\b|gta(?=\b|[456]))", re.IGNORECASE)
 
 
 def choose_hourly(records: dict[str, list[dict]], seen: set[str],
-                  now_ts: int, lookback: int = LOOKBACK_SECONDS) -> list[dict]:
-    """At most one unique most-viewed clip per whitelisted creator per hour."""
+                  now_ts: int, lookback: int = LOOKBACK_SECONDS, per_channel: int = 1) -> list[dict]:
+    """Select up to per_channel unique most-viewed clips per authorized creator."""
     low = now_ts - lookback
     selected = []
     for slug in CHANNELS:
@@ -50,8 +50,8 @@ def choose_hourly(records: dict[str, list[dict]], seen: set[str],
             if duration is not None and (duration < 15 or duration > 600):
                 continue
             eligible.append(clip)
-        if eligible:
-            best = max(eligible, key=lambda c: (c["views"], c["timestamp"]))
+        unique = {clip["id"]: clip for clip in eligible}
+        for best in sorted(unique.values(), key=lambda c: (c["views"], c["timestamp"]), reverse=True)[:per_channel]:
             selected.append({
                 "id": best["id"], "channel": slug, "url": best["url"],
                 "views": best["views"], "timestamp": best["timestamp"],
@@ -88,7 +88,8 @@ def save_state(path: Path, state: dict) -> None:
 
 
 def discover(outdir: Path, state_path: Path, now_ts: int | None = None,
-             lookback_minutes: int = 60, recover_undispatched: bool = False) -> dict:
+             lookback_minutes: int = 60, recover_undispatched: bool = False,
+             per_channel: int = 1) -> dict:
     now_ts = int(datetime.now(timezone.utc).timestamp()) if now_ts is None else now_ts
     state = load_state(state_path)
     records = {}
@@ -108,7 +109,7 @@ def discover(outdir: Path, state_path: Path, now_ts: int | None = None,
         raise ValueError("Busca de clipes limitada a 1-240 minutos.")
     excluded = set(state["dispatched_ids"]) if recover_undispatched else set(state["seen_ids"])
     selected = choose_hourly(records, excluded, now_ts,
-                             lookback=lookback_minutes * 60)
+                             lookback=lookback_minutes * 60, per_channel=per_channel)
     state["seen_ids"].extend(x["id"] for x in selected)
     state["last_batch"] = selected
     state["last_batch_at"] = now_ts
@@ -116,7 +117,7 @@ def discover(outdir: Path, state_path: Path, now_ts: int | None = None,
     report = {
         "generated_at_utc": datetime.fromtimestamp(now_ts, timezone.utc).isoformat(),
         "lookback_minutes": lookback_minutes,
-        "selection": f"most-viewed clip created within last {lookback_minutes} minutes, max one/channel",
+        "selection": f"most-viewed clip created within last {lookback_minutes} minutes, max {per_channel}/channel",
         "queried_channels": len(CHANNELS),
         "successful_channels": len(CHANNELS) - len(errors),
         "errors": errors,
@@ -129,7 +130,7 @@ def discover(outdir: Path, state_path: Path, now_ts: int | None = None,
     lines = [
         f"# Corteszinsbr — melhores clipes dos últimos {lookback_minutes} minutos",
         "",
-        f"Selecionados: **{len(selected)}** (máximo de 1 por canal; 5 no total).",
+        f"Selecionados: **{len(selected)}** (máximo de {per_channel} por canal; {per_channel * len(CHANNELS)} no total).",
         f"Canais consultados com sucesso: **{len(CHANNELS)-len(errors)} de {len(CHANNELS)}**.",
         "**Nenhum vídeo publicado.** Visualizações = total atual do clipe.",
         "", "| Canal | Views | Clipe |", "|---|---:|---|",
@@ -192,6 +193,7 @@ def dispatch(state_path: Path, daily_cap: int = DEFAULT_DAILY_CAP, now_ts: int |
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dispatch", action="store_true")
+    parser.add_argument("--per-channel", type=int, choices=[1, 2], default=1)
     parser.add_argument("--output", type=Path, default=ROOT / "discovery")
     parser.add_argument("--state", type=Path, default=DEFAULT_STATE)
     parser.add_argument("--daily-cap", type=int, default=DEFAULT_DAILY_CAP)
@@ -207,7 +209,7 @@ def main():
     else:
         discover(args.output, args.state,
                  lookback_minutes=args.lookback_minutes,
-                 recover_undispatched=args.recover_undispatched)
+                 recover_undispatched=args.recover_undispatched, per_channel=args.per_channel)
 
 
 if __name__ == "__main__":
