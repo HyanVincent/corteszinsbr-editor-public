@@ -236,7 +236,7 @@ def ass_time(sec: float) -> str:
     return f'{h}:{m:02}:{sec:02}.{cs:02}'
 
 
-def write_ass(segs: list[dict], start: float, end: float, dest: Path) -> bool:
+def write_ass(segs: list[dict], start: float, end: float, dest: Path, reference_style: bool = False) -> bool:
     """Render truly pixel-sized subtitle text at 1080x1920, unlike default SRT scaling."""
     chunks=subtitle_chunks(segs,start,end)
     if not chunks: return False
@@ -250,9 +250,17 @@ def write_ass(segs: list[dict], start: float, end: float, dest: Path) -> bool:
         '-1,0,0,0,100,100,0,0,1,3,1,2,80,80,300,1\n\n[Events]\n'
         'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
     )
+    if reference_style:
+        header = header.replace('DejaVu Sans,44,', 'DejaVu Sans,49,').replace('1,3,1,2,80,80,300,1', '1,6,0,2,60,60,400,1')
     lines=[]
     for c in chunks:
         caption=c['text'].replace('\\','\\\\').replace('{','(').replace('}',')').replace('\n',' ')
+        if reference_style:
+            words = caption.upper().split()
+            if words:
+                idx = max(range(len(words)), key=lambda i: len(words[i]))
+                words[idx] = r"{\c&H00FFFF&}" + words[idx] + r"{\c&HFFFFFF&}"
+            caption = " ".join(words)
         lines.append(f'Dialogue: 0,{ass_time(c["start"])},{ass_time(c["end"])},Streamer,,0,0,0,,{caption}')
     dest.write_text(header+'\n'.join(lines)+'\n',encoding='utf-8')
     return True
@@ -392,7 +400,8 @@ def render(media: Path, start: float, end: float, channel: str, subs: list[dict]
         "[foreground_source]scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos,"
         "setsar=1"
     )
-    if credit:
+    reference_style = channel in {"allanstag", "brabox", "coringa"}
+    if credit and not reference_style:
         foreground += (
             f",drawtext=fontfile={FONT}:textfile={ff_filter_escape(credit_file)}:"
             "fontcolor=white:fontsize=34:borderw=2:bordercolor=black@0.95:"
@@ -405,11 +414,23 @@ def render(media: Path, start: float, end: float, channel: str, subs: list[dict]
         foreground + "[foreground]",
         "[background][foreground]overlay=x=(W-w)/2:y=(H-h)/2:shortest=1[composition]",
     ]
-    if layout != "standard":
+    if layout != "standard" and not reference_style:
         filter_parts = reaction_filters(layout, credit_file)
+    if reference_style:
+        filter_parts[-1] = filter_parts[-1].replace("[composition]", "[reference_base]")
+        credit_ass = output / (stem + "_credit.ass")
+        credit_ass.write_text(
+            "[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\n"
+            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+            "Style: Credit,DejaVu Sans,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,20,20,0,1\n\n[Events]\n"
+            "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+            + f"Dialogue: 0,0:00:00.00,{ass_time(end-start)},Credit,,0,0,0,,"
+            + r"{\an8\pos(540,620)\c&H00FF00&}KICK.COM{\c&HFFFFFF&}/" + channel.upper() + "\n",
+            encoding="utf-8")
+        filter_parts.append(f"[reference_base]ass='{ff_filter_escape(credit_ass)}'[composition]")
     if has_subs and subtitle_mode == "auto":
         ass = output/(stem + ".ass")
-        if write_ass(subs, start, end, ass):
+        if write_ass(subs, start, end, ass, reference_style=reference_style):
             filter_parts.append(f"[composition]ass='{ff_filter_escape(ass)}'[final]")
         else:
             filter_parts.append("[composition]null[final]")
@@ -474,7 +495,8 @@ def main():
                else choose_windows(length, levels, segments, count=args.max_clips))
     outputs_meta=[]
     for i,(start,end,score) in enumerate(windows,1):
-        layout = editorial_layout(media, channel, categories, start)
+        layout = ("standard" if channel in {"allanstag", "brabox", "coringa"}
+                  else editorial_layout(media, channel, categories, start))
         out=render(media,start,end,channel,segments,outputs,i,
                    subtitle_mode=args.subtitle_mode,layout=layout)
         subtitle_burned = (args.subtitle_mode == "auto"
