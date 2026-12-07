@@ -2,8 +2,8 @@
   "requested_by": "Corteszinsbr - revisão manual",
   "creator": "allanstag",
   "url": "https://kick.com/allanstag/clips/clip_01M985RKR7Y0D819CC92FFQKP4",
-  "purpose": "Teste manual do novo template, sem publicar",
+  "purpose": "Teste premium manual, sem publicar",
   "approved_for_review": true,
-  "retry_reason": "Validar correção dos testes de regressão e renderização",
-  "retry_number": 2
+  "retry_reason": "Validar qualidade CRF 12, FPS nativo e template",
+  "retry_number": 3
 }
