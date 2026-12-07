@@ -63,6 +63,9 @@ def fetch_excerpt(url: str, start: int, window_sec: int, out: Path) -> Path:
         "-f", "bv*+ba/b",
         "-o", str(out / "source.%(ext)s"), url,
     ]
+    # Public clips are already bounded; avoid a lossy keyframe-cut transcode.
+    if re.search(r"/clips?/[^/?#]+", url.split("?")[0]):
+        args = [arg for arg in args if arg not in {"--download-sections", f"*{start}-{start + window_sec}", "--force-keyframes-at-cuts"}]
     run(args)
     media = [p for p in out.glob("source.*") if p.suffix.lower() in VIDEO_EXTS]
     if not media:
@@ -442,8 +445,8 @@ def render(media: Path, start: float, end: float, channel: str, subs: list[dict]
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.3f}",
          *inputs, "-t", f"{max(0.1, end-start):.3f}",
          "-filter_complex", ";".join(filter_parts), "-map", "[final]", "-map", "0:a?",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-r", "30",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)])
+         "-c:v", "libx264", "-preset", "fast", "-crf", "17", "-r", "30",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)])
     return out
 
 
