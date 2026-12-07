@@ -383,6 +383,24 @@ def reaction_filters(layout: str, credit_file: Path) -> list[str]:
     return parts
 
 
+def source_fps(media: Path) -> str:
+    """Keep the source cadence, capped at 60 fps; fall back to 30 if unavailable."""
+    from fractions import Fraction
+    try:
+        probe = subprocess.run(
+            ["ffprobe", "-v", "error", "-select_streams", "v:0",
+             "-show_entries", "stream=avg_frame_rate", "-of",
+             "default=noprint_wrappers=1:nokey=1", str(media)],
+            capture_output=True, text=True, check=True, timeout=15,
+        )
+        rate = Fraction(probe.stdout.strip())
+        if rate > 0:
+            return str(min(rate, Fraction(60)))
+    except (OSError, ValueError, ZeroDivisionError, subprocess.SubprocessError):
+        pass
+    return "30"
+
+
 def render(media: Path, start: float, end: float, channel: str, subs: list[dict],
            output: Path, idx: int, subtitle_mode: str = "auto", layout: str = "standard"):
     # In auto mode, embed all recognized speech, including game dialogue.
@@ -404,6 +422,8 @@ def render(media: Path, start: float, end: float, channel: str, subs: list[dict]
         "setsar=1"
     )
     reference_style = channel in {"allanstag", "brabox", "coringa"}
+    if reference_style:
+        foreground += ",unsharp=5:5:0.30:5:5:0.0"
     if credit and not reference_style:
         foreground += (
             f",drawtext=fontfile={FONT}:textfile={ff_filter_escape(credit_file)}:"
@@ -445,8 +465,8 @@ def render(media: Path, start: float, end: float, channel: str, subs: list[dict]
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.3f}",
          *inputs, "-t", f"{max(0.1, end-start):.3f}",
          "-filter_complex", ";".join(filter_parts), "-map", "[final]", "-map", "0:a?",
-         "-c:v", "libx264", "-preset", "fast", "-crf", "17", "-r", "30",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)])
+         "-c:v", "libx264", "-preset", "slow", "-crf", "12", "-r", source_fps(media),
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", str(out)])
     return out
 
 
