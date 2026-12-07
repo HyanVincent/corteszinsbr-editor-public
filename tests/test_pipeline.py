@@ -79,8 +79,14 @@ def test_subtitle_auto_keeps_source_credit(tmp_path, monkeypatch):
              subtitle_mode="auto")
     graph=calls[0][calls[0].index("-filter_complex")+1]
     assert "]ass='" in graph
-    assert "textfile=" in graph
-
+    assert "_credit.ass" in graph
+    credit = (tmp_path/"out"/"corte_01_credit.ass").read_text()
+    assert r"{\an8\pos(540,620)\c&H00FF00&}KICK.COM{\c&HFFFFFF&}/ALLANSTAG" in credit
+    assert (tmp_path/"out"/"corte_01_fonte.txt").read_text() == "KICK.COM/ALLANSTAG"
+    captions = (tmp_path/"out"/"corte_01.ass").read_text()
+    assert r"{\c&H00FFFF&}OLHA{\c&HFFFFFF&}" in captions
+    assert "SÓ" in captions
+    assert "overlay=x=(W-w)/2:y=(H-h)/2" in graph
 
 
 def test_direct_kick_clip_keeps_full_duration_to_three_minutes():
