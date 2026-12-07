@@ -113,7 +113,13 @@
     "clip_01M97D2DW35RZVXVVQ3XBDHV8Y",
     "clip_01M985RKR7Y0D819CC92FFQKP4",
     "clip_01M9814GW4DDAVT5BWDRA5BHF6",
-    "clip_01M97WKYG18F13J7DET8Q3F8RM"
+    "clip_01M97WKYG18F13J7DET8Q3F8RM",
+    "clip_01M984X3GXF4NEXKQM2W71FW60",
+    "clip_01M989BE0F4N9SBGJX9TR2XVJH",
+    "clip_01M9806TFYXKJQD5VPZ5Q21JZ4",
+    "clip_01M982RQ6ZBPKWWKH24MY9G1JX",
+    "clip_01M9869GDFZRE1PCF2F9DKM1AV",
+    "clip_01M98049MA8VJ98Z4KGFHR87G0"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -229,7 +235,13 @@
     "clip_01M97D2DW35RZVXVVQ3XBDHV8Y",
     "clip_01M985RKR7Y0D819CC92FFQKP4",
     "clip_01M9814GW4DDAVT5BWDRA5BHF6",
-    "clip_01M97WKYG18F13J7DET8Q3F8RM"
+    "clip_01M97WKYG18F13J7DET8Q3F8RM",
+    "clip_01M984X3GXF4NEXKQM2W71FW60",
+    "clip_01M989BE0F4N9SBGJX9TR2XVJH",
+    "clip_01M9806TFYXKJQD5VPZ5Q21JZ4",
+    "clip_01M982RQ6ZBPKWWKH24MY9G1JX",
+    "clip_01M9869GDFZRE1PCF2F9DKM1AV",
+    "clip_01M98049MA8VJ98Z4KGFHR87G0"
   ],
   "daily_dispatch": {
     "2026-11-24": 9,
@@ -245,42 +257,75 @@
     "2026-12-04": 9,
     "2026-12-05": 12,
     "2026-12-06": 7,
-    "2026-12-07": 7
+    "2026-12-07": 13
   },
   "last_batch": [
     {
-      "id": "clip_01M985RKR7Y0D819CC92FFQKP4",
+      "id": "clip_01M984X3GXF4NEXKQM2W71FW60",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01M985RKR7Y0D819CC92FFQKP4",
-      "views": 4,
-      "timestamp": 1796644657,
-      "duration_seconds": 56.0,
+      "url": "https://kick.com/allanstag/clips/clip_01M984X3GXF4NEXKQM2W71FW60",
+      "views": 3,
+      "timestamp": 1796643708,
+      "duration_seconds": 87.0,
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01M9814GW4DDAVT5BWDRA5BHF6",
+      "id": "clip_01M989BE0F4N9SBGJX9TR2XVJH",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01M989BE0F4N9SBGJX9TR2XVJH",
+      "views": 2,
+      "timestamp": 1796648378,
+      "duration_seconds": 44.0,
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01M9806TFYXKJQD5VPZ5Q21JZ4",
       "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01M9814GW4DDAVT5BWDRA5BHF6",
-      "views": 8,
-      "timestamp": 1796639724,
-      "duration_seconds": 128.0,
+      "url": "https://kick.com/brabox/clips/clip_01M9806TFYXKJQD5VPZ5Q21JZ4",
+      "views": 7,
+      "timestamp": 1796638762,
+      "duration_seconds": 180.0,
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01M97WKYG18F13J7DET8Q3F8RM",
+      "id": "clip_01M982RQ6ZBPKWWKH24MY9G1JX",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01M982RQ6ZBPKWWKH24MY9G1JX",
+      "views": 6,
+      "timestamp": 1796641424,
+      "duration_seconds": 30.0,
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01M9869GDFZRE1PCF2F9DKM1AV",
       "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01M97WKYG18F13J7DET8Q3F8RM",
-      "views": 11,
-      "timestamp": 1796635089,
-      "duration_seconds": 46.0,
+      "url": "https://kick.com/coringa/clips/clip_01M9869GDFZRE1PCF2F9DKM1AV",
+      "views": 10,
+      "timestamp": 1796645134,
+      "duration_seconds": 76.0,
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01M98049MA8VJ98Z4KGFHR87G0",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01M98049MA8VJ98Z4KGFHR87G0",
+      "views": 9,
+      "timestamp": 1796638682,
+      "duration_seconds": 180.0,
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1796646178
+  "last_batch_at": 1796649833
 }
