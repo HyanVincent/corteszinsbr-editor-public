@@ -173,7 +173,19 @@ def test_hourly_allows_age_flag_for_gta_only():
 
 def test_three_unique_ranked_clips_per_creator():
     now = 1800000000
-    a, b, c, d = [clip(k, "allanstag", now-10, v) for k, v in zip("abcd", [100, 300, 200, 50])]
+    a, b, c, d = [clip(k, "allanstag", now-100*i, v) for i, (k, v) in enumerate(zip("abcd", [100, 300, 200, 50]))]
     out = h.choose_hourly({"allanstag": [a,b,c,d,b]}, set(), now, per_channel=3)
     assert [x["id"] for x in out] == [b["id"], c["id"], a["id"]]
     assert h.DEFAULT_DAILY_CAP == 45
+
+
+def test_overlapping_moments_replace_duplicates_with_next_candidate():
+    now = 1800000000
+    a = clip("a", "allanstag", now-10, 300, length=60)
+    b = clip("b", "allanstag", now-15, 200, length=60)
+    c = clip("c", "allanstag", now-200, 100, length=30)
+    out = h.choose_hourly({"allanstag":[a,b,c]}, set(), now, per_channel=2)
+    assert [x["id"] for x in out] == [a["id"], c["id"]]
+    out = h.choose_hourly({"allanstag":[b,c]}, {a["id"]}, now, per_channel=2, history=[a])
+    assert [x["id"] for x in out] == [c["id"]]
+    assert not h.same_moment(a, {**b, "channel":"brabox"})
