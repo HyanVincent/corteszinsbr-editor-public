@@ -1,7 +1,7 @@
 name: Corteszinsbr - descobrir e editar (publico)
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -36,7 +36,7 @@ jobs:
       - name: Find clips from three selected channels
         run: |
           CORTESZINSBR_ACTIVE_CHANNELS=allanstag,brabox,coringa python src/hourly_clips.py --state data/hourly_seen.json \
-            --output discovery --lookback-minutes 240 --recover-undispatched --per-channel 2
+            --output discovery --lookback-minutes 240 --recover-undispatched --per-channel 3
       - name: Save public metadata report
         uses: actions/upload-artifact@v4
         with:
@@ -45,11 +45,11 @@ jobs:
             discovery/hourly_candidates.json
             discovery/hourly_candidates.md
           retention-days: 2
-      - name: Dispatch up to eighteen edits per day (no publishing)
+      - name: Dispatch up to forty-five edits per day (no publishing)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          CORTESZINSBR_ACTIVE_CHANNELS=allanstag,brabox,coringa python src/hourly_clips.py --dispatch --state data/hourly_seen.json --daily-cap 18
+          CORTESZINSBR_ACTIVE_CHANNELS=allanstag,brabox,coringa python src/hourly_clips.py --dispatch --state data/hourly_seen.json --daily-cap 45
       - name: Persist public deduplication data
         run: |
           git config user.name "github-actions[bot]"
