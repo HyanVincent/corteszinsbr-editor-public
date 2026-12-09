@@ -25,7 +25,7 @@ HISTORY = ROOT / "data" / "discovery_seen.json"
 TIMEZONE = ZoneInfo("America/Sao_Paulo")
 LOOKBACK_SECONDS = 3600
 LIST_LIMIT = 100
-DEFAULT_DAILY_CAP = 18
+DEFAULT_DAILY_CAP = 45
 GTA_CATEGORY = re.compile(r"^(?:grand theft auto\b|gta(?=\b|[456]))", re.IGNORECASE)
 
 
@@ -193,7 +193,7 @@ def dispatch(state_path: Path, daily_cap: int = DEFAULT_DAILY_CAP, now_ts: int |
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dispatch", action="store_true")
-    parser.add_argument("--per-channel", type=int, choices=[1, 2], default=1)
+    parser.add_argument("--per-channel", type=int, choices=[1, 2, 3], default=1)
     parser.add_argument("--output", type=Path, default=ROOT / "discovery")
     parser.add_argument("--state", type=Path, default=DEFAULT_STATE)
     parser.add_argument("--daily-cap", type=int, default=DEFAULT_DAILY_CAP)
