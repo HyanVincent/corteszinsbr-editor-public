@@ -15,6 +15,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import unicodedata
 from zoneinfo import ZoneInfo
 
 from discover_clips import CHANNELS, list_clips
@@ -29,11 +30,33 @@ DEFAULT_DAILY_CAP = 45
 GTA_CATEGORY = re.compile(r"^(?:grand theft auto\b|gta(?=\b|[456]))", re.IGNORECASE)
 
 
+def title_tokens(clip):
+    title = unicodedata.normalize('NFKD', str(clip.get('title') or '').lower())
+    return set(re.findall(r'[a-z0-9]+', ''.join(c for c in title if not unicodedata.combining(c))))
+
+
+def same_moment(a, b):
+    if a.get('channel') != b.get('channel'):
+        return False
+    ta, tb = a.get('timestamp'), b.get('timestamp')
+    if not isinstance(ta, int) or not isinstance(tb, int):
+        return False
+    da, db = a.get('duration_seconds'), b.get('duration_seconds')
+    # Creation time is only a proxy for the end of a live clip, not a VOD offset.
+    if isinstance(da, (int, float)) and isinstance(db, (int, float)) and min(da, db) > 0:
+        overlap = min(ta, tb) - max(ta-da, tb-db)
+        if overlap >= 0.65 * min(da, db) and overlap >= 10:
+            return True
+    x, y = title_tokens(a), title_tokens(b)
+    return abs(ta-tb) <= 180 and min(len(x), len(y)) >= 4 and len(x & y) / len(x | y) >= 0.8
+
+
 def choose_hourly(records: dict[str, list[dict]], seen: set[str],
-                  now_ts: int, lookback: int = LOOKBACK_SECONDS, per_channel: int = 1) -> list[dict]:
+                  now_ts: int, lookback: int = LOOKBACK_SECONDS, per_channel: int = 1, history: list[dict] | None = None) -> list[dict]:
     """Select up to per_channel unique most-viewed clips per authorized creator."""
     low = now_ts - lookback
     selected = []
+    history = history or []
     for slug in CHANNELS:
         eligible = []
         for clip in records.get(slug, []):
@@ -51,11 +74,18 @@ def choose_hourly(records: dict[str, list[dict]], seen: set[str],
                 continue
             eligible.append(clip)
         unique = {clip["id"]: clip for clip in eligible}
-        for best in sorted(unique.values(), key=lambda c: (c["views"], c["timestamp"]), reverse=True)[:per_channel]:
+        count = 0
+        for best in sorted(unique.values(), key=lambda c: (c["views"], c["timestamp"]), reverse=True):
+            if count >= per_channel:
+                break
+            if any(same_moment(best, old) for old in history + selected):
+                continue
+            count += 1
             selected.append({
                 "id": best["id"], "channel": slug, "url": best["url"],
                 "views": best["views"], "timestamp": best["timestamp"],
                 "duration_seconds": best.get("duration_seconds"),
+                "title": best.get("title", ""),
                 "rule": "highest_views_created_last_hour",
                 "needs_content_review": True,
                 "auto_published": False,
@@ -74,6 +104,7 @@ def load_state(path: Path) -> dict:
         raise ValueError("Estado de clipes inválido")
     state.setdefault("dispatched_ids", [])
     state.setdefault("daily_dispatch", {})
+    state.setdefault("moment_history", [])
     state.setdefault("last_batch", [])
     state.setdefault("last_batch_at", 0)
     return state
@@ -108,8 +139,16 @@ def discover(outdir: Path, state_path: Path, now_ts: int | None = None,
     if not 1 <= lookback_minutes <= 240:
         raise ValueError("Busca de clipes limitada a 1-240 minutos.")
     excluded = set(state["dispatched_ids"]) if recover_undispatched else set(state["seen_ids"])
+    dispatched = set(state["dispatched_ids"])
+    history = {x["id"]: x for x in state["moment_history"] + state["last_batch"] if x["id"] in dispatched}
+    for items in records.values():
+        for x in items:
+            if x["id"] in dispatched:
+                history[x["id"]] = x
+    state["moment_history"] = [x for x in history.values() if isinstance(x.get("timestamp"), int) and x["timestamp"] >= now_ts - 7*86400][-3000:]
     selected = choose_hourly(records, excluded, now_ts,
-                             lookback=lookback_minutes * 60, per_channel=per_channel)
+                             lookback=lookback_minutes * 60, per_channel=per_channel,
+                             history=state["moment_history"])
     state["seen_ids"].extend(x["id"] for x in selected)
     state["last_batch"] = selected
     state["last_batch_at"] = now_ts
@@ -176,6 +215,7 @@ def dispatch(state_path: Path, daily_cap: int = DEFAULT_DAILY_CAP, now_ts: int |
             continue
         already.add(clip["id"])
         state["dispatched_ids"].append(clip["id"])
+        state["moment_history"].append(clip)
         queued.append(clip["url"])
         used += 1
         state["daily_dispatch"][day] = used
