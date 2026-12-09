@@ -169,3 +169,11 @@ def test_hourly_allows_age_flag_for_gta_only():
     selected = h.choose_hourly({"gabepeixe": candidates}, set(), now)
     assert [item["id"] for item in selected] == [candidates[0]["id"]]
     assert selected[0]["needs_content_review"] is True
+
+
+def test_three_unique_ranked_clips_per_creator():
+    now = 1800000000
+    a, b, c, d = [clip(k, "allanstag", now-10, v) for k, v in zip("abcd", [100, 300, 200, 50])]
+    out = h.choose_hourly({"allanstag": [a,b,c,d,b]}, set(), now, per_channel=3)
+    assert [x["id"] for x in out] == [b["id"], c["id"], a["id"]]
+    assert h.DEFAULT_DAILY_CAP == 45
