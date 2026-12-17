@@ -258,7 +258,10 @@
     "clip_01MA0M1CKYTK4XY9SST4FC66C2",
     "clip_01MA0MZBR6R10TAJBXY7F1GG96",
     "clip_01MA0MQD9ER0ZWJ5DVJY20Y9FZ",
-    "clip_01MA0MKZXEVDR518F85V66QFVJ"
+    "clip_01MA0MKZXEVDR518F85V66QFVJ",
+    "clip_01MA1FVVR66DMH900SNDSN5PW4",
+    "clip_01MA1RH5H2NX6JE034E6GNQDCK",
+    "clip_01MA1RC75Y9W3G1BHRDGZ5RDH0"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -518,7 +521,10 @@
     "clip_01MA0M1CKYTK4XY9SST4FC66C2",
     "clip_01MA0MZBR6R10TAJBXY7F1GG96",
     "clip_01MA0MQD9ER0ZWJ5DVJY20Y9FZ",
-    "clip_01MA0MKZXEVDR518F85V66QFVJ"
+    "clip_01MA0MKZXEVDR518F85V66QFVJ",
+    "clip_01MA1FVVR66DMH900SNDSN5PW4",
+    "clip_01MA1RH5H2NX6JE034E6GNQDCK",
+    "clip_01MA1RC75Y9W3G1BHRDGZ5RDH0"
   ],
   "daily_dispatch": {
     "2026-12-04": 9,
@@ -534,183 +540,48 @@
     "2026-12-14": 8,
     "2026-12-15": 9,
     "2026-12-16": 19,
-    "2026-12-17": 6
+    "2026-12-17": 9
   },
   "last_batch": [
     {
-      "id": "clip_01MA0MHXGYAY8PM4KAYN61SM17",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MA0MHXGYAY8PM4KAYN61SM17",
-      "views": 4,
-      "timestamp": 1797465377,
-      "duration_seconds": 180.0,
-      "title": "brabox dirigindo seu carro pela primeira vez",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MA0P9TSPPARQ40TX5VCJYYF8",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MA0P9TSPPARQ40TX5VCJYYF8",
-      "views": 3,
-      "timestamp": 1797467275,
-      "duration_seconds": 180.0,
-      "title": "kkkkkkk",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MA0M1CKYTK4XY9SST4FC66C2",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MA0M1CKYTK4XY9SST4FC66C2",
-      "views": 3,
-      "timestamp": 1797465015,
-      "duration_seconds": 180.0,
-      "title": "brabox dirigindo seu carro pela primeira vez pt2",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MA0MZBR6R10TAJBXY7F1GG96",
+      "id": "clip_01MA1FVVR66DMH900SNDSN5PW4",
       "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA0MZBR6R10TAJBXY7F1GG96",
-      "views": 12,
-      "timestamp": 1797465943,
-      "duration_seconds": 56.0,
-      "title": "...",
+      "url": "https://kick.com/coringa/clips/clip_01MA1FVVR66DMH900SNDSN5PW4",
+      "views": 5,
+      "timestamp": 1797494087,
+      "duration_seconds": 24.0,
+      "title": "coringa",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MA0MQD9ER0ZWJ5DVJY20Y9FZ",
+      "id": "clip_01MA1RH5H2NX6JE034E6GNQDCK",
       "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA0MQD9ER0ZWJ5DVJY20Y9FZ",
-      "views": 4,
-      "timestamp": 1797465560,
-      "duration_seconds": 180.0,
-      "title": "u",
+      "url": "https://kick.com/coringa/clips/clip_01MA1RH5H2NX6JE034E6GNQDCK",
+      "views": 1,
+      "timestamp": 1797503111,
+      "duration_seconds": 73.0,
+      "title": "fhnk",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MA0MKZXEVDR518F85V66QFVJ",
+      "id": "clip_01MA1RC75Y9W3G1BHRDGZ5RDH0",
       "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA0MKZXEVDR518F85V66QFVJ",
-      "views": 4,
-      "timestamp": 1797465443,
-      "duration_seconds": 180.0,
-      "title": "v",
+      "url": "https://kick.com/coringa/clips/clip_01MA1RC75Y9W3G1BHRDGZ5RDH0",
+      "views": 1,
+      "timestamp": 1797502949,
+      "duration_seconds": 45.0,
+      "title": "fghj",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1797478434,
+  "last_batch_at": 1797503842,
   "moment_history": [
-    {
-      "id": "clip_01M9F2JBA5BGGTDM2SZDXKVQVB",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01M9F2JBA5BGGTDM2SZDXKVQVB",
-      "views": 11,
-      "timestamp": 1796876140,
-      "duration_seconds": 125.0,
-      "title": ".",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M9F49V7FKZ88287487GKFQ0S",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01M9F49V7FKZ88287487GKFQ0S",
-      "title": "kkkkkkkkkkkk",
-      "views": 13,
-      "timestamp": 1796877948,
-      "duration_seconds": 39.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01M9F2FW1YA3HBWH48BTAGGS16",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01M9F2FW1YA3HBWH48BTAGGS16",
-      "views": 5,
-      "timestamp": 1796876027,
-      "duration_seconds": 180.0,
-      "title": "F",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M9F1BTCC6219F5DSA3FA877Q",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01M9F1BTCC6219F5DSA3FA877Q",
-      "views": 4,
-      "timestamp": 1796874866,
-      "duration_seconds": 41.0,
-      "title": "coringa dando lance no r34",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M9F3S7ZG772ZXJMW0VTME7JZ",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01M9F3S7ZG772ZXJMW0VTME7JZ",
-      "views": 3,
-      "timestamp": 1796877373,
-      "duration_seconds": 143.0,
-      "title": "kkkkkkkkkkkkkk",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M9F6DJCGRZM39E3F0RQD8PXF",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01M9F6DJCGRZM39E3F0RQD8PXF",
-      "views": 5,
-      "timestamp": 1796880134,
-      "duration_seconds": 29.0,
-      "title": "w",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M9F69CRX4GVP1M0ETA9F5NG2",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01M9F69CRX4GVP1M0ETA9F5NG2",
-      "views": 5,
-      "timestamp": 1796880048,
-      "duration_seconds": 33.0,
-      "title": "w dms",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01M9F5R638986RYJ1D281Q5Q1Y",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01M9F5R638986RYJ1D281Q5Q1Y",
-      "views": 5,
-      "timestamp": 1796879450,
-      "duration_seconds": 80.0,
-      "title": "reação",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
     {
       "id": "clip_01M9GN7Z6M516D8G386565RPBQ",
       "channel": "allanstag",
@@ -1712,7 +1583,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01M9ZY9VAR27ESSPVQWFHMBJ9B",
       "title": "hgjg",
-      "views": 13,
+      "views": 20,
       "timestamp": 1797442054,
       "duration_seconds": 142.0,
       "categories": [
@@ -1861,70 +1732,124 @@
       "id": "clip_01MA0MHXGYAY8PM4KAYN61SM17",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MA0MHXGYAY8PM4KAYN61SM17",
+      "title": "brabox dirigindo seu carro pela primeira vez",
       "views": 4,
       "timestamp": 1797465377,
       "duration_seconds": 180.0,
-      "title": "brabox dirigindo seu carro pela primeira vez",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA0P9TSPPARQ40TX5VCJYYF8",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MA0P9TSPPARQ40TX5VCJYYF8",
-      "views": 3,
+      "title": "kkkkkkk",
+      "views": 6,
       "timestamp": 1797467275,
       "duration_seconds": 180.0,
-      "title": "kkkkkkk",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA0M1CKYTK4XY9SST4FC66C2",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MA0M1CKYTK4XY9SST4FC66C2",
+      "title": "brabox dirigindo seu carro pela primeira vez pt2",
       "views": 3,
       "timestamp": 1797465015,
       "duration_seconds": 180.0,
-      "title": "brabox dirigindo seu carro pela primeira vez pt2",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA0MZBR6R10TAJBXY7F1GG96",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA0MZBR6R10TAJBXY7F1GG96",
-      "views": 12,
+      "title": "...",
+      "views": 14,
       "timestamp": 1797465943,
       "duration_seconds": 56.0,
-      "title": "...",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA0MQD9ER0ZWJ5DVJY20Y9FZ",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA0MQD9ER0ZWJ5DVJY20Y9FZ",
+      "title": "u",
       "views": 4,
       "timestamp": 1797465560,
       "duration_seconds": 180.0,
-      "title": "u",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA0MKZXEVDR518F85V66QFVJ",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA0MKZXEVDR518F85V66QFVJ",
-      "views": 4,
+      "title": "v",
+      "views": 7,
       "timestamp": 1797465443,
       "duration_seconds": 180.0,
-      "title": "v",
+      "categories": [
+        "IRL"
+      ],
+      "needs_content_review": true,
+      "age_restricted": false,
+      "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MA1FVVR66DMH900SNDSN5PW4",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA1FVVR66DMH900SNDSN5PW4",
+      "views": 5,
+      "timestamp": 1797494087,
+      "duration_seconds": 24.0,
+      "title": "coringa",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA1RH5H2NX6JE034E6GNQDCK",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA1RH5H2NX6JE034E6GNQDCK",
+      "views": 1,
+      "timestamp": 1797503111,
+      "duration_seconds": 73.0,
+      "title": "fhnk",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA1RC75Y9W3G1BHRDGZ5RDH0",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA1RC75Y9W3G1BHRDGZ5RDH0",
+      "views": 1,
+      "timestamp": 1797502949,
+      "duration_seconds": 45.0,
+      "title": "fghj",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
