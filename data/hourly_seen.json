@@ -342,7 +342,11 @@
     "clip_01MA8YZPBKFYEXH3HAS9AXBQBF",
     "clip_01MA93Q8M9H3KM1C84XRK8XCA1",
     "clip_01MA92K70ZHWMG97JVP3MQ7QPH",
-    "clip_01MA91PHNMRZVH8158DA91K2KV"
+    "clip_01MA91PHNMRZVH8158DA91K2KV",
+    "clip_01MA9Q4APNACRV4VWJQ1WFAC2Z",
+    "clip_01MA9RGXXM1335G30E4V9JVQK5",
+    "clip_01MA9SYZW2HHTDZNY04H8WD4AF",
+    "clip_01MA9N278XGPK7RQ7ZMV1JCT0P"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -686,7 +690,11 @@
     "clip_01MA8YZPBKFYEXH3HAS9AXBQBF",
     "clip_01MA93Q8M9H3KM1C84XRK8XCA1",
     "clip_01MA92K70ZHWMG97JVP3MQ7QPH",
-    "clip_01MA91PHNMRZVH8158DA91K2KV"
+    "clip_01MA91PHNMRZVH8158DA91K2KV",
+    "clip_01MA9Q4APNACRV4VWJQ1WFAC2Z",
+    "clip_01MA9RGXXM1335G30E4V9JVQK5",
+    "clip_01MA9SYZW2HHTDZNY04H8WD4AF",
+    "clip_01MA9N278XGPK7RQ7ZMV1JCT0P"
   ],
   "daily_dispatch": {
     "2026-12-07": 18,
@@ -702,59 +710,59 @@
     "2026-12-17": 26,
     "2026-12-18": 34,
     "2026-12-19": 26,
-    "2026-12-20": 4
+    "2026-12-20": 8
   },
   "last_batch": [
     {
-      "id": "clip_01MA8YZPBKFYEXH3HAS9AXBQBF",
+      "id": "clip_01MA9Q4APNACRV4VWJQ1WFAC2Z",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA8YZPBKFYEXH3HAS9AXBQBF",
-      "views": 14,
-      "timestamp": 1797744756,
-      "duration_seconds": 30.0,
-      "title": "olha o pote do raony",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MA93Q8M9H3KM1C84XRK8XCA1",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA93Q8M9H3KM1C84XRK8XCA1",
-      "views": 12,
-      "timestamp": 1797749772,
-      "duration_seconds": 31.0,
-      "title": "Triste",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MA92K70ZHWMG97JVP3MQ7QPH",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA92K70ZHWMG97JVP3MQ7QPH",
-      "views": 12,
-      "timestamp": 1797748566,
-      "duration_seconds": 30.0,
-      "title": "Kkkkkk baixo nivel",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MA91PHNMRZVH8158DA91K2KV",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA91PHNMRZVH8158DA91K2KV",
-      "views": 18,
-      "timestamp": 1797747609,
+      "url": "https://kick.com/allanstag/clips/clip_01MA9Q4APNACRV4VWJQ1WFAC2Z",
+      "views": 9,
+      "timestamp": 1797770073,
       "duration_seconds": 180.0,
-      "title": "clip edit",
+      "title": "00",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA9RGXXM1335G30E4V9JVQK5",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA9RGXXM1335G30E4V9JVQK5",
+      "views": 7,
+      "timestamp": 1797771748,
+      "duration_seconds": 180.0,
+      "title": "coringa esquiando",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA9SYZW2HHTDZNY04H8WD4AF",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA9SYZW2HHTDZNY04H8WD4AF",
+      "views": 6,
+      "timestamp": 1797773144,
+      "duration_seconds": 101.0,
+      "title": "kkkkkk",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA9N278XGPK7RQ7ZMV1JCT0P",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA9N278XGPK7RQ7ZMV1JCT0P",
+      "views": 6,
+      "timestamp": 1797768058,
+      "duration_seconds": 72.0,
+      "title": "Coringa falando com o Ricardinho ACF",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1797756360,
+  "last_batch_at": 1797778483,
   "moment_history": [
     {
       "id": "clip_01M9S1MREGM9P10Z9W5A5BF768",
@@ -2318,7 +2326,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA6VBAQV011DT2N8X83XGSBG",
       "title": "ghh",
-      "views": 13,
+      "views": 15,
       "timestamp": 1797673829,
       "duration_seconds": 62.0,
       "categories": [
@@ -2363,7 +2371,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA7HT9SWT1FBBFHJZ1JS54W2",
       "title": "BETE",
-      "views": 15,
+      "views": 16,
       "timestamp": 1797697428,
       "duration_seconds": 74.0,
       "categories": [
@@ -2468,7 +2476,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA7WASS9VB5TZW20VPEKWF6P",
       "title": "junior santos",
-      "views": 11,
+      "views": 13,
       "timestamp": 1797708453,
       "duration_seconds": 82.0,
       "categories": [
@@ -2498,7 +2506,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MA7PMKGCS9HSMRS827P82ESK",
       "title": "roxinhaclipes",
-      "views": 23,
+      "views": 27,
       "timestamp": 1797702474,
       "duration_seconds": 76.0,
       "categories": [
@@ -2528,7 +2536,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA7JMTAJ03N4W0QPCCF0Y89B",
       "title": "coringa fala do seu carro novo",
-      "views": 14,
+      "views": 15,
       "timestamp": 1797698312,
       "duration_seconds": 15.0,
       "categories": [
@@ -2558,7 +2566,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA7QNMQQ6HAAW8RST84EFB2T",
       "title": "1",
-      "views": 10,
+      "views": 11,
       "timestamp": 1797703607,
       "duration_seconds": 141.0,
       "categories": [
@@ -2588,7 +2596,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA85PXN0R2ZGR8ESHRA7ADHM",
       "title": "kkk",
-      "views": 19,
+      "views": 22,
       "timestamp": 1797718250,
       "duration_seconds": 91.0,
       "categories": [
@@ -2603,7 +2611,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA84AQH9FTQ0GTKW2BY30M02",
       "title": "ggggg",
-      "views": 11,
+      "views": 12,
       "timestamp": 1797716804,
       "duration_seconds": 30.0,
       "categories": [
@@ -2618,7 +2626,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA8HTZBBVFYXCNVGKCX03QRX",
       "title": "k",
-      "views": 10,
+      "views": 13,
       "timestamp": 1797731024,
       "duration_seconds": 103.0,
       "categories": [
@@ -2633,7 +2641,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA8HMQZ9XKMGXBB5DGG46CSX",
       "title": "lol",
-      "views": 7,
+      "views": 9,
       "timestamp": 1797730764,
       "duration_seconds": 180.0,
       "categories": [
@@ -2648,7 +2656,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA8GB5C24KP5EJSR4G294F4J",
       "title": "jsjsjsj",
-      "views": 10,
+      "views": 12,
       "timestamp": 1797729480,
       "duration_seconds": 77.0,
       "categories": [
@@ -2662,46 +2670,106 @@
       "id": "clip_01MA8YZPBKFYEXH3HAS9AXBQBF",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA8YZPBKFYEXH3HAS9AXBQBF",
-      "views": 14,
+      "title": "olha o pote do raony",
+      "views": 16,
       "timestamp": 1797744756,
       "duration_seconds": 30.0,
-      "title": "olha o pote do raony",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA93Q8M9H3KM1C84XRK8XCA1",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA93Q8M9H3KM1C84XRK8XCA1",
-      "views": 12,
+      "title": "Triste",
+      "views": 25,
       "timestamp": 1797749772,
       "duration_seconds": 31.0,
-      "title": "Triste",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA92K70ZHWMG97JVP3MQ7QPH",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA92K70ZHWMG97JVP3MQ7QPH",
-      "views": 12,
+      "title": "Kkkkkk baixo nivel",
+      "views": 19,
       "timestamp": 1797748566,
       "duration_seconds": 30.0,
-      "title": "Kkkkkk baixo nivel",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MA91PHNMRZVH8158DA91K2KV",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA91PHNMRZVH8158DA91K2KV",
-      "views": 18,
+      "title": "clip edit",
+      "views": 22,
       "timestamp": 1797747609,
       "duration_seconds": 180.0,
-      "title": "clip edit",
+      "categories": [
+        "IRL"
+      ],
+      "needs_content_review": true,
+      "age_restricted": false,
+      "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MA9Q4APNACRV4VWJQ1WFAC2Z",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MA9Q4APNACRV4VWJQ1WFAC2Z",
+      "views": 9,
+      "timestamp": 1797770073,
+      "duration_seconds": 180.0,
+      "title": "00",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA9RGXXM1335G30E4V9JVQK5",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA9RGXXM1335G30E4V9JVQK5",
+      "views": 7,
+      "timestamp": 1797771748,
+      "duration_seconds": 180.0,
+      "title": "coringa esquiando",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA9SYZW2HHTDZNY04H8WD4AF",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA9SYZW2HHTDZNY04H8WD4AF",
+      "views": 6,
+      "timestamp": 1797773144,
+      "duration_seconds": 101.0,
+      "title": "kkkkkk",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MA9N278XGPK7RQ7ZMV1JCT0P",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MA9N278XGPK7RQ7ZMV1JCT0P",
+      "views": 6,
+      "timestamp": 1797768058,
+      "duration_seconds": 72.0,
+      "title": "Coringa falando com o Ricardinho ACF",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
