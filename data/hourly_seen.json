@@ -362,7 +362,11 @@
     "clip_01MAAR8J0013B5B8EGM9QEXD2B",
     "clip_01MAAXDYD09GPX4G7QT4R0DZJM",
     "clip_01MAB0SFZX2S5QE85S5Z4MRP46",
-    "clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ"
+    "clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ",
+    "clip_01MABP7RQGCPPRJY49WTZ7Y0PP",
+    "clip_01MABPE9NSWEJE098D201KPTNJ",
+    "clip_01MABS5T838XCFJ76B00MM70KD",
+    "clip_01MABPYE8JTDCZKYJWZ6MSWC4B"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -726,10 +730,13 @@
     "clip_01MAAR8J0013B5B8EGM9QEXD2B",
     "clip_01MAAXDYD09GPX4G7QT4R0DZJM",
     "clip_01MAB0SFZX2S5QE85S5Z4MRP46",
-    "clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ"
+    "clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ",
+    "clip_01MABP7RQGCPPRJY49WTZ7Y0PP",
+    "clip_01MABPE9NSWEJE098D201KPTNJ",
+    "clip_01MABS5T838XCFJ76B00MM70KD",
+    "clip_01MABPYE8JTDCZKYJWZ6MSWC4B"
   ],
   "daily_dispatch": {
-    "2026-12-07": 18,
     "2026-12-08": 16,
     "2026-12-09": 16,
     "2026-12-10": 18,
@@ -742,83 +749,60 @@
     "2026-12-17": 26,
     "2026-12-18": 34,
     "2026-12-19": 26,
-    "2026-12-20": 24
+    "2026-12-20": 24,
+    "2026-12-21": 4
   },
   "last_batch": [
     {
-      "id": "clip_01MAARJNR9FZF1VBSAXDEYFJ1S",
+      "id": "clip_01MABP7RQGCPPRJY49WTZ7Y0PP",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAARJNR9FZF1VBSAXDEYFJ1S",
-      "views": 4,
-      "timestamp": 1797805146,
-      "duration_seconds": 115.0,
-      "title": "K",
+      "url": "https://kick.com/allanstag/clips/clip_01MABP7RQGCPPRJY49WTZ7Y0PP",
+      "views": 13,
+      "timestamp": 1797836244,
+      "duration_seconds": 180.0,
+      "title": "jesus cristo",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MAARFJ96PKDY13TSP2FNJB2X",
+      "id": "clip_01MABPE9NSWEJE098D201KPTNJ",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAARFJ96PKDY13TSP2FNJB2X",
-      "views": 4,
-      "timestamp": 1797805051,
-      "duration_seconds": 130.0,
-      "title": "K",
+      "url": "https://kick.com/allanstag/clips/clip_01MABPE9NSWEJE098D201KPTNJ",
+      "views": 12,
+      "timestamp": 1797836523,
+      "duration_seconds": 15.0,
+      "title": "KKKKKKKKKKKK",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MAAR8J0013B5B8EGM9QEXD2B",
+      "id": "clip_01MABS5T838XCFJ76B00MM70KD",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAAR8J0013B5B8EGM9QEXD2B",
-      "views": 4,
-      "timestamp": 1797804816,
-      "duration_seconds": 132.0,
-      "title": "K",
+      "url": "https://kick.com/allanstag/clips/clip_01MABS5T838XCFJ76B00MM70KD",
+      "views": 11,
+      "timestamp": 1797839336,
+      "duration_seconds": 34.0,
+      "title": "começo jogo",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MAAXDYD09GPX4G7QT4R0DZJM",
+      "id": "clip_01MABPYE8JTDCZKYJWZ6MSWC4B",
       "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAAXDYD09GPX4G7QT4R0DZJM",
-      "views": 6,
-      "timestamp": 1797810338,
-      "duration_seconds": 86.0,
-      "title": "Reação do Coringa ao comprar seu r34",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MAB0SFZX2S5QE85S5Z4MRP46",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAB0SFZX2S5QE85S5Z4MRP46",
-      "views": 4,
-      "timestamp": 1797813772,
-      "duration_seconds": 121.0,
-      "title": "1",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ",
-      "views": 4,
-      "timestamp": 1797809318,
-      "duration_seconds": 27.0,
-      "title": "56965",
+      "url": "https://kick.com/coringa/clips/clip_01MABPYE8JTDCZKYJWZ6MSWC4B",
+      "views": 10,
+      "timestamp": 1797836987,
+      "duration_seconds": 15.0,
+      "title": "6",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1797819062,
+  "last_batch_at": 1797843572,
   "moment_history": [
     {
       "id": "clip_01M9TJWYHDVZE774TK5TVKM58M",
@@ -2634,7 +2618,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MA93Q8M9H3KM1C84XRK8XCA1",
       "title": "Triste",
-      "views": 35,
+      "views": 37,
       "timestamp": 1797749772,
       "duration_seconds": 31.0,
       "categories": [
@@ -2664,7 +2648,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MA91PHNMRZVH8158DA91K2KV",
       "title": "clip edit",
-      "views": 34,
+      "views": 39,
       "timestamp": 1797747609,
       "duration_seconds": 180.0,
       "categories": [
@@ -2739,7 +2723,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MAA0WHY74PHZJZWR5S467NQE",
       "title": "brabox",
-      "views": 6,
+      "views": 12,
       "timestamp": 1797780297,
       "duration_seconds": 180.0,
       "categories": [
@@ -2769,7 +2753,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAA14VVWS60CDEQ9QDTXTK3H",
       "title": "coringa toma um susto",
-      "views": 9,
+      "views": 10,
       "timestamp": 1797780740,
       "duration_seconds": 126.0,
       "categories": [
@@ -2888,70 +2872,136 @@
       "id": "clip_01MAARJNR9FZF1VBSAXDEYFJ1S",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAARJNR9FZF1VBSAXDEYFJ1S",
+      "title": "K",
       "views": 4,
       "timestamp": 1797805146,
       "duration_seconds": 115.0,
-      "title": "K",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAARFJ96PKDY13TSP2FNJB2X",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAARFJ96PKDY13TSP2FNJB2X",
+      "title": "K",
       "views": 4,
       "timestamp": 1797805051,
       "duration_seconds": 130.0,
-      "title": "K",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAAR8J0013B5B8EGM9QEXD2B",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAAR8J0013B5B8EGM9QEXD2B",
-      "views": 4,
+      "title": "K",
+      "views": 5,
       "timestamp": 1797804816,
       "duration_seconds": 132.0,
-      "title": "K",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAAXDYD09GPX4G7QT4R0DZJM",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAAXDYD09GPX4G7QT4R0DZJM",
-      "views": 6,
+      "title": "Reação do Coringa ao comprar seu r34",
+      "views": 7,
       "timestamp": 1797810338,
       "duration_seconds": 86.0,
-      "title": "Reação do Coringa ao comprar seu r34",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAB0SFZX2S5QE85S5Z4MRP46",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAB0SFZX2S5QE85S5Z4MRP46",
-      "views": 4,
+      "title": "1",
+      "views": 5,
       "timestamp": 1797813772,
       "duration_seconds": 121.0,
-      "title": "1",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAAWH8Z3XWMBGBYG5H4HYGMQ",
+      "title": "56965",
       "views": 4,
       "timestamp": 1797809318,
       "duration_seconds": 27.0,
-      "title": "56965",
+      "categories": [
+        "Special Events"
+      ],
+      "needs_content_review": true,
+      "age_restricted": false,
+      "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MABP7RQGCPPRJY49WTZ7Y0PP",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MABP7RQGCPPRJY49WTZ7Y0PP",
+      "views": 13,
+      "timestamp": 1797836244,
+      "duration_seconds": 180.0,
+      "title": "jesus cristo",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MABPE9NSWEJE098D201KPTNJ",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MABPE9NSWEJE098D201KPTNJ",
+      "views": 12,
+      "timestamp": 1797836523,
+      "duration_seconds": 15.0,
+      "title": "KKKKKKKKKKKK",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MABS5T838XCFJ76B00MM70KD",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MABS5T838XCFJ76B00MM70KD",
+      "views": 11,
+      "timestamp": 1797839336,
+      "duration_seconds": 34.0,
+      "title": "começo jogo",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MABPYE8JTDCZKYJWZ6MSWC4B",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MABPYE8JTDCZKYJWZ6MSWC4B",
+      "views": 10,
+      "timestamp": 1797836987,
+      "duration_seconds": 15.0,
+      "title": "6",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
