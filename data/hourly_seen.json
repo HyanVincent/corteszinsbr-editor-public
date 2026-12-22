@@ -380,7 +380,13 @@
     "clip_01MADN8TGA4FA6T7JG8GX214N3",
     "clip_01MADMYJR9SHEH7GD0SQQE71TM",
     "clip_01MADNQA3S97RYC5J8ZE64KQDP",
-    "clip_01MADNSXZJV4SQ7P8Y2K3N9ARD"
+    "clip_01MADNSXZJV4SQ7P8Y2K3N9ARD",
+    "clip_01MAE6ES6TJN2SZ4095E0KZH61",
+    "clip_01MAE2ZQDH33RVBQRKD0ET5ZC8",
+    "clip_01MAE6V8SC89WC7T9YH1GXN6Z4",
+    "clip_01MAEAKM0428B1DQEHMTJAD4GN",
+    "clip_01MADYNMY4PQT9KDW902QF7MSY",
+    "clip_01MADYEJT4M27PV99X43W8NCC2"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -762,10 +768,15 @@
     "clip_01MADN8TGA4FA6T7JG8GX214N3",
     "clip_01MADMYJR9SHEH7GD0SQQE71TM",
     "clip_01MADNQA3S97RYC5J8ZE64KQDP",
-    "clip_01MADNSXZJV4SQ7P8Y2K3N9ARD"
+    "clip_01MADNSXZJV4SQ7P8Y2K3N9ARD",
+    "clip_01MAE6ES6TJN2SZ4095E0KZH61",
+    "clip_01MAE2ZQDH33RVBQRKD0ET5ZC8",
+    "clip_01MAE6V8SC89WC7T9YH1GXN6Z4",
+    "clip_01MAEAKM0428B1DQEHMTJAD4GN",
+    "clip_01MADYNMY4PQT9KDW902QF7MSY",
+    "clip_01MADYEJT4M27PV99X43W8NCC2"
   ],
   "daily_dispatch": {
-    "2026-12-08": 16,
     "2026-12-09": 16,
     "2026-12-10": 18,
     "2026-12-11": 9,
@@ -778,83 +789,84 @@
     "2026-12-18": 34,
     "2026-12-19": 26,
     "2026-12-20": 24,
-    "2026-12-21": 18
+    "2026-12-21": 18,
+    "2026-12-22": 6
   },
   "last_batch": [
     {
-      "id": "clip_01MAD90VTMZQGYSBS3T17T8183",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAD90VTMZQGYSBS3T17T8183",
-      "views": 7,
-      "timestamp": 1797889559,
-      "duration_seconds": 135.0,
-      "title": "Jesus cristo?",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MAD9866GC19WCCVYHZ45SKC3",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAD9866GC19WCCVYHZ45SKC3",
-      "views": 6,
-      "timestamp": 1797889751,
-      "duration_seconds": 58.0,
-      "title": "Sao jorge",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MADN8TGA4FA6T7JG8GX214N3",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MADN8TGA4FA6T7JG8GX214N3",
-      "views": 3,
-      "timestamp": 1797902371,
-      "duration_seconds": 175.0,
-      "title": "kishow de inteligencia allan",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MADMYJR9SHEH7GD0SQQE71TM",
+      "id": "clip_01MAE6ES6TJN2SZ4095E0KZH61",
       "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MADMYJR9SHEH7GD0SQQE71TM",
-      "views": 6,
-      "timestamp": 1797902001,
+      "url": "https://kick.com/brabox/clips/clip_01MAE6ES6TJN2SZ4095E0KZH61",
+      "views": 8,
+      "timestamp": 1797920377,
+      "duration_seconds": 25.0,
+      "title": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAE2ZQDH33RVBQRKD0ET5ZC8",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAE2ZQDH33RVBQRKD0ET5ZC8",
+      "views": 5,
+      "timestamp": 1797916751,
+      "duration_seconds": 100.0,
+      "title": "...",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAE6V8SC89WC7T9YH1GXN6Z4",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAE6V8SC89WC7T9YH1GXN6Z4",
+      "views": 4,
+      "timestamp": 1797920788,
+      "duration_seconds": 66.0,
+      "title": "KKKKKKKKKKK",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAEAKM0428B1DQEHMTJAD4GN",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAEAKM0428B1DQEHMTJAD4GN",
+      "views": 4,
+      "timestamp": 1797924738,
       "duration_seconds": 30.0,
-      "title": "a",
+      "title": "Coringa acompanha o drift na pista japonesa",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MADNQA3S97RYC5J8ZE64KQDP",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MADNQA3S97RYC5J8ZE64KQDP",
-      "views": 2,
-      "timestamp": 1797902825,
-      "duration_seconds": 109.0,
-      "title": "1",
+      "id": "clip_01MADYNMY4PQT9KDW902QF7MSY",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MADYNMY4PQT9KDW902QF7MSY",
+      "views": 3,
+      "timestamp": 1797912198,
+      "duration_seconds": 30.0,
+      "title": "Coringa mostra sua nova tatuagem",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MADNSXZJV4SQ7P8Y2K3N9ARD",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MADNSXZJV4SQ7P8Y2K3N9ARD",
-      "views": 1,
-      "timestamp": 1797902900,
-      "duration_seconds": 103.0,
-      "title": ".....",
+      "id": "clip_01MADYEJT4M27PV99X43W8NCC2",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MADYEJT4M27PV99X43W8NCC2",
+      "views": 3,
+      "timestamp": 1797912069,
+      "duration_seconds": 101.0,
+      "title": "treta",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1797902961,
+  "last_batch_at": 1797926359,
   "moment_history": [
     {
       "id": "clip_01M9WRE0B9WP2H186QDVM7S2VN",
@@ -2880,7 +2892,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAB0SFZX2S5QE85S5Z4MRP46",
       "title": "1",
-      "views": 6,
+      "views": 8,
       "timestamp": 1797813772,
       "duration_seconds": 121.0,
       "categories": [
@@ -2940,7 +2952,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MABS5T838XCFJ76B00MM70KD",
       "title": "começo jogo",
-      "views": 13,
+      "views": 14,
       "timestamp": 1797839336,
       "duration_seconds": 34.0,
       "categories": [
@@ -2955,7 +2967,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MABPYE8JTDCZKYJWZ6MSWC4B",
       "title": "6",
-      "views": 13,
+      "views": 16,
       "timestamp": 1797836987,
       "duration_seconds": 15.0,
       "categories": [
@@ -3045,7 +3057,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MACN3R4Q64J6AY8VX0MEJMGY",
       "title": "2",
-      "views": 10,
+      "views": 11,
       "timestamp": 1797868628,
       "duration_seconds": 180.0,
       "categories": [
@@ -3060,7 +3072,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MACP7M110YHX4DAHN42VW6H9",
       "title": "Drift no melhor modelo velozes e furiosos! Raiz!",
-      "views": 5,
+      "views": 7,
       "timestamp": 1797869850,
       "duration_seconds": 174.0,
       "categories": [
@@ -3075,7 +3087,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MACNB5MJ5F9X0MHYS1T8PKYZ",
       "title": "1",
-      "views": 5,
+      "views": 6,
       "timestamp": 1797868873,
       "duration_seconds": 138.0,
       "categories": [
@@ -3089,37 +3101,46 @@
       "id": "clip_01MAD90VTMZQGYSBS3T17T8183",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAD90VTMZQGYSBS3T17T8183",
-      "views": 7,
+      "title": "Jesus cristo?",
+      "views": 8,
       "timestamp": 1797889559,
       "duration_seconds": 135.0,
-      "title": "Jesus cristo?",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "League of Legends"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAD9866GC19WCCVYHZ45SKC3",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAD9866GC19WCCVYHZ45SKC3",
-      "views": 6,
+      "title": "Sao jorge",
+      "views": 7,
       "timestamp": 1797889751,
       "duration_seconds": 58.0,
-      "title": "Sao jorge",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "League of Legends"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MADN8TGA4FA6T7JG8GX214N3",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MADN8TGA4FA6T7JG8GX214N3",
-      "views": 3,
+      "title": "kishow de inteligencia allan",
+      "views": 6,
       "timestamp": 1797902371,
       "duration_seconds": 175.0,
-      "title": "kishow de inteligencia allan",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "League of Legends"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MADMYJR9SHEH7GD0SQQE71TM",
@@ -3153,6 +3174,78 @@
       "timestamp": 1797902900,
       "duration_seconds": 103.0,
       "title": ".....",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAE6ES6TJN2SZ4095E0KZH61",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAE6ES6TJN2SZ4095E0KZH61",
+      "views": 8,
+      "timestamp": 1797920377,
+      "duration_seconds": 25.0,
+      "title": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAE2ZQDH33RVBQRKD0ET5ZC8",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAE2ZQDH33RVBQRKD0ET5ZC8",
+      "views": 5,
+      "timestamp": 1797916751,
+      "duration_seconds": 100.0,
+      "title": "...",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAE6V8SC89WC7T9YH1GXN6Z4",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAE6V8SC89WC7T9YH1GXN6Z4",
+      "views": 4,
+      "timestamp": 1797920788,
+      "duration_seconds": 66.0,
+      "title": "KKKKKKKKKKK",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAEAKM0428B1DQEHMTJAD4GN",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAEAKM0428B1DQEHMTJAD4GN",
+      "views": 4,
+      "timestamp": 1797924738,
+      "duration_seconds": 30.0,
+      "title": "Coringa acompanha o drift na pista japonesa",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MADYNMY4PQT9KDW902QF7MSY",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MADYNMY4PQT9KDW902QF7MSY",
+      "views": 3,
+      "timestamp": 1797912198,
+      "duration_seconds": 30.0,
+      "title": "Coringa mostra sua nova tatuagem",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MADYEJT4M27PV99X43W8NCC2",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MADYEJT4M27PV99X43W8NCC2",
+      "views": 3,
+      "timestamp": 1797912069,
+      "duration_seconds": 101.0,
+      "title": "treta",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
