@@ -454,7 +454,16 @@
     "clip_01MANWHR2G46XYQWDM6ZQW34G6",
     "clip_01MANY6SWS96H88XT93JQWCPJ9",
     "clip_01MANV41PT4NVVCGTMRAHP3QK7",
-    "clip_01MAP55ABM33WWTC1RN8DVDP1E"
+    "clip_01MAP55ABM33WWTC1RN8DVDP1E",
+    "clip_01MAPR005671ZKKGG39JW51YX9",
+    "clip_01MAPN8BAJ82YNMFVQP3VK3HX1",
+    "clip_01MAPM46A4CSB2MVAZH4BAYVGR",
+    "clip_01MAPX0VX5GGKD80YN6R44F5BM",
+    "clip_01MAPWYKH4GVM4B8DWET8EZ9T8",
+    "clip_01MAPWWCPRYFCF9EVHBWDXVMW8",
+    "clip_01MAPZDJDT7GKMCZJ69C046XHP",
+    "clip_01MAPYA9AZDJY4JXC0KZWXFNDM",
+    "clip_01MAPY6Y2MPXPKXACE0BVGD4XM"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -910,7 +919,16 @@
     "clip_01MANWHR2G46XYQWDM6ZQW34G6",
     "clip_01MANY6SWS96H88XT93JQWCPJ9",
     "clip_01MANV41PT4NVVCGTMRAHP3QK7",
-    "clip_01MAP55ABM33WWTC1RN8DVDP1E"
+    "clip_01MAP55ABM33WWTC1RN8DVDP1E",
+    "clip_01MAPR005671ZKKGG39JW51YX9",
+    "clip_01MAPN8BAJ82YNMFVQP3VK3HX1",
+    "clip_01MAPM46A4CSB2MVAZH4BAYVGR",
+    "clip_01MAPX0VX5GGKD80YN6R44F5BM",
+    "clip_01MAPWYKH4GVM4B8DWET8EZ9T8",
+    "clip_01MAPWWCPRYFCF9EVHBWDXVMW8",
+    "clip_01MAPZDJDT7GKMCZJ69C046XHP",
+    "clip_01MAPYA9AZDJY4JXC0KZWXFNDM",
+    "clip_01MAPY6Y2MPXPKXACE0BVGD4XM"
   ],
   "daily_dispatch": {
     "2026-12-12": 14,
@@ -926,288 +944,120 @@
     "2026-12-22": 20,
     "2026-12-23": 27,
     "2026-12-24": 19,
-    "2026-12-25": 8
+    "2026-12-25": 17
   },
   "last_batch": [
     {
-      "id": "clip_01MANSRF57EFWFX5R64EEYAE4X",
+      "id": "clip_01MAPR005671ZKKGG39JW51YX9",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MANSRF57EFWFX5R64EEYAE4X",
-      "views": 4,
-      "timestamp": 1798175487,
-      "duration_seconds": 63.0,
-      "title": ",",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MANXV4FC46S38VYKBPB1JSXY",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MANXV4FC46S38VYKBPB1JSXY",
-      "views": 3,
-      "timestamp": 1798179852,
-      "duration_seconds": 19.0,
-      "title": "Esse é o ...",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MANSJR3M3XR7P9XYV6QMK9JD",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MANSJR3M3XR7P9XYV6QMK9JD",
-      "views": 3,
-      "timestamp": 1798175302,
-      "duration_seconds": 128.0,
-      "title": "k",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MAP051909CW8TQ84XZAY1P0T",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MAP051909CW8TQ84XZAY1P0T",
-      "views": 9,
-      "timestamp": 1798182197,
-      "duration_seconds": 80.0,
-      "title": "a",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MANWHR2G46XYQWDM6ZQW34G6",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MANWHR2G46XYQWDM6ZQW34G6",
-      "views": 3,
-      "timestamp": 1798178418,
-      "duration_seconds": 152.0,
-      "title": "a",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MANY6SWS96H88XT93JQWCPJ9",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MANY6SWS96H88XT93JQWCPJ9",
-      "views": 2,
-      "timestamp": 1798180150,
-      "duration_seconds": 180.0,
-      "title": "2",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MANV41PT4NVVCGTMRAHP3QK7",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MANV41PT4NVVCGTMRAHP3QK7",
-      "views": 8,
-      "timestamp": 1798176910,
-      "duration_seconds": 180.0,
-      "title": ".",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MAP55ABM33WWTC1RN8DVDP1E",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAP55ABM33WWTC1RN8DVDP1E",
+      "url": "https://kick.com/allanstag/clips/clip_01MAPR005671ZKKGG39JW51YX9",
       "views": 5,
-      "timestamp": 1798187460,
-      "duration_seconds": 18.0,
-      "title": "FELIZ NATAL",
+      "timestamp": 1798207216,
+      "duration_seconds": 85.0,
+      "title": "allan na retro",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPN8BAJ82YNMFVQP3VK3HX1",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAPN8BAJ82YNMFVQP3VK3HX1",
+      "views": 3,
+      "timestamp": 1798204317,
+      "duration_seconds": 124.0,
+      "title": "K",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPM46A4CSB2MVAZH4BAYVGR",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAPM46A4CSB2MVAZH4BAYVGR",
+      "views": 3,
+      "timestamp": 1798203146,
+      "duration_seconds": 180.0,
+      "title": "K",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPX0VX5GGKD80YN6R44F5BM",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAPX0VX5GGKD80YN6R44F5BM",
+      "views": 4,
+      "timestamp": 1798212484,
+      "duration_seconds": 104.0,
+      "title": "roxinhaclipes",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPWYKH4GVM4B8DWET8EZ9T8",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAPWYKH4GVM4B8DWET8EZ9T8",
+      "views": 2,
+      "timestamp": 1798212414,
+      "duration_seconds": 59.0,
+      "title": "roxinhaclipes",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPWWCPRYFCF9EVHBWDXVMW8",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAPWWCPRYFCF9EVHBWDXVMW8",
+      "views": 2,
+      "timestamp": 1798212334,
+      "duration_seconds": 90.0,
+      "title": "roxinhaclipes",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPZDJDT7GKMCZJ69C046XHP",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAPZDJDT7GKMCZJ69C046XHP",
+      "views": 2,
+      "timestamp": 1798214991,
+      "duration_seconds": 23.0,
+      "title": "...",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPYA9AZDJY4JXC0KZWXFNDM",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAPYA9AZDJY4JXC0KZWXFNDM",
+      "views": 2,
+      "timestamp": 1798213822,
+      "duration_seconds": 44.0,
+      "title": "...",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPY6Y2MPXPKXACE0BVGD4XM",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAPY6Y2MPXPKXACE0BVGD4XM",
+      "views": 2,
+      "timestamp": 1798213706,
+      "duration_seconds": 15.0,
+      "title": "...",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1798189460,
+  "last_batch_at": 1798216661,
   "moment_history": [
-    {
-      "id": "clip_01MA4910JFG3WCBK293N015932",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA4910JFG3WCBK293N015932",
-      "title": "c",
-      "views": 16,
-      "timestamp": 1797587577,
-      "duration_seconds": 59.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4JNKRXC5FSS0FARRCAMW1Q",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA4JNKRXC5FSS0FARRCAMW1Q",
-      "title": "c",
-      "views": 12,
-      "timestamp": 1797597679,
-      "duration_seconds": 50.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4G8GZQNKK58EHY0KPV8WHM",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA4G8GZQNKK58EHY0KPV8WHM",
-      "title": "c",
-      "views": 9,
-      "timestamp": 1797595181,
-      "duration_seconds": 88.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4FVD32MP19QMHH1JEV5G75",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MA4FVD32MP19QMHH1JEV5G75",
-      "title": "yayah",
-      "views": 20,
-      "timestamp": 1797594667,
-      "duration_seconds": 180.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4GV283MP6A5KXXNCPMFQY5",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MA4GV283MP6A5KXXNCPMFQY5",
-      "title": "kkk",
-      "views": 36,
-      "timestamp": 1797595700,
-      "duration_seconds": 180.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4F1WMBE376G1A8DCWNKW7B",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MA4F1WMBE376G1A8DCWNKW7B",
-      "title": "vivencias",
-      "views": 14,
-      "timestamp": 1797593833,
-      "duration_seconds": 180.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4H1PM833KYPVPSZSS5X8WM",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA4H1PM833KYPVPSZSS5X8WM",
-      "title": "PERNA NAPOLITANA",
-      "views": 16,
-      "timestamp": 1797596101,
-      "duration_seconds": 61.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4BVE1WMS4WH8WK71MA48YA",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA4BVE1WMS4WH8WK71MA48YA",
-      "title": "cghh",
-      "views": 12,
-      "timestamp": 1797590472,
-      "duration_seconds": 62.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4BGCQH5WA91C32FCKY99QX",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA4BGCQH5WA91C32FCKY99QX",
-      "title": "tatu",
-      "views": 12,
-      "timestamp": 1797590146,
-      "duration_seconds": 35.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4VFFWQ8MGHESVBN4HB2QNT",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA4VFFWQ8MGHESVBN4HB2QNT",
-      "title": ".",
-      "views": 16,
-      "timestamp": 1797606904,
-      "duration_seconds": 43.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4SBFXC7D2YD4M8BDQ8D7N2",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA4SBFXC7D2YD4M8BDQ8D7N2",
-      "title": "kkk",
-      "views": 10,
-      "timestamp": 1797604651,
-      "duration_seconds": 134.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4TQPS5D58SJ0SRSGZJ2WB5",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MA4TQPS5D58SJ0SRSGZJ2WB5",
-      "title": "aa",
-      "views": 9,
-      "timestamp": 1797606081,
-      "duration_seconds": 15.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
     {
       "id": "clip_01MA537XWZ8DJ6JMG2419FGZKN",
       "channel": "brabox",
@@ -1246,51 +1096,6 @@
       "views": 12,
       "timestamp": 1797618271,
       "duration_seconds": 42.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA505TK9H0Y0MBJ5WNM6796C",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA505TK9H0Y0MBJ5WNM6796C",
-      "title": "KARALHOOOO",
-      "views": 19,
-      "timestamp": 1797611788,
-      "duration_seconds": 36.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4XAWBS6EN7AR0A1G9EBFHG",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA4XAWBS6EN7AR0A1G9EBFHG",
-      "title": ".",
-      "views": 23,
-      "timestamp": 1797608924,
-      "duration_seconds": 15.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA4V9JGBGHGR9B192WR1QXF2",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA4V9JGBGHGR9B192WR1QXF2",
-      "title": "ok",
-      "views": 15,
-      "timestamp": 1797606689,
-      "duration_seconds": 15.0,
       "categories": [
         "IRL"
       ],
@@ -3271,7 +3076,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MAMP0EX08SKE3V5CZ5RW5ER0",
       "title": "que isso cara",
-      "views": 40,
+      "views": 43,
       "timestamp": 1798138045,
       "duration_seconds": 68.0,
       "categories": [
@@ -3355,7 +3160,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAN9ZJ199RDJPXKWYGMK7ARS",
       "title": "...",
-      "views": 4,
+      "views": 7,
       "timestamp": 1798158941,
       "duration_seconds": 48.0,
       "categories": [
@@ -3370,7 +3175,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MANDZDN3M07GTG4PRRKVM29E",
       "title": "mbPPE",
-      "views": 5,
+      "views": 7,
       "timestamp": 1798163166,
       "duration_seconds": 24.0,
       "categories": [
@@ -3385,7 +3190,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAN31E729XKSW579RNVD6A95",
       "title": "coringa reflexoes",
-      "views": 29,
+      "views": 38,
       "timestamp": 1798151661,
       "duration_seconds": 42.0,
       "categories": [
@@ -3400,7 +3205,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAN7V933MDT0652MRGY70ZW4",
       "title": "reflexao",
-      "views": 34,
+      "views": 42,
       "timestamp": 1798156795,
       "duration_seconds": 52.0,
       "categories": [
@@ -3415,7 +3220,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAN2YSYN7GWS50FZ3VTMCBEP",
       "title": "coringa",
-      "views": 8,
+      "views": 10,
       "timestamp": 1798151567,
       "duration_seconds": 180.0,
       "categories": [
@@ -3429,94 +3234,226 @@
       "id": "clip_01MANSRF57EFWFX5R64EEYAE4X",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MANSRF57EFWFX5R64EEYAE4X",
-      "views": 4,
+      "title": ",",
+      "views": 5,
       "timestamp": 1798175487,
       "duration_seconds": 63.0,
-      "title": ",",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MANXV4FC46S38VYKBPB1JSXY",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MANXV4FC46S38VYKBPB1JSXY",
-      "views": 3,
+      "title": "Esse é o ...",
+      "views": 13,
       "timestamp": 1798179852,
       "duration_seconds": 19.0,
-      "title": "Esse é o ...",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MANSJR3M3XR7P9XYV6QMK9JD",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MANSJR3M3XR7P9XYV6QMK9JD",
-      "views": 3,
+      "title": "k",
+      "views": 4,
       "timestamp": 1798175302,
       "duration_seconds": 128.0,
-      "title": "k",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAP051909CW8TQ84XZAY1P0T",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MAP051909CW8TQ84XZAY1P0T",
-      "views": 9,
+      "title": "a",
+      "views": 10,
       "timestamp": 1798182197,
       "duration_seconds": 80.0,
-      "title": "a",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MANWHR2G46XYQWDM6ZQW34G6",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MANWHR2G46XYQWDM6ZQW34G6",
-      "views": 3,
+      "title": "a",
+      "views": 4,
       "timestamp": 1798178418,
       "duration_seconds": 152.0,
-      "title": "a",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MANY6SWS96H88XT93JQWCPJ9",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MANY6SWS96H88XT93JQWCPJ9",
+      "title": "2",
       "views": 2,
       "timestamp": 1798180150,
       "duration_seconds": 180.0,
-      "title": "2",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "Just Chatting"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MANV41PT4NVVCGTMRAHP3QK7",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MANV41PT4NVVCGTMRAHP3QK7",
-      "views": 8,
+      "title": ".",
+      "views": 12,
       "timestamp": 1798176910,
       "duration_seconds": 180.0,
-      "title": ".",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAP55ABM33WWTC1RN8DVDP1E",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAP55ABM33WWTC1RN8DVDP1E",
-      "views": 5,
+      "title": "FELIZ NATAL",
+      "views": 14,
       "timestamp": 1798187460,
       "duration_seconds": 18.0,
-      "title": "FELIZ NATAL",
+      "categories": [
+        "IRL"
+      ],
+      "needs_content_review": true,
+      "age_restricted": false,
+      "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MAPR005671ZKKGG39JW51YX9",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAPR005671ZKKGG39JW51YX9",
+      "views": 5,
+      "timestamp": 1798207216,
+      "duration_seconds": 85.0,
+      "title": "allan na retro",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPN8BAJ82YNMFVQP3VK3HX1",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAPN8BAJ82YNMFVQP3VK3HX1",
+      "views": 3,
+      "timestamp": 1798204317,
+      "duration_seconds": 124.0,
+      "title": "K",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPM46A4CSB2MVAZH4BAYVGR",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAPM46A4CSB2MVAZH4BAYVGR",
+      "views": 3,
+      "timestamp": 1798203146,
+      "duration_seconds": 180.0,
+      "title": "K",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPX0VX5GGKD80YN6R44F5BM",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAPX0VX5GGKD80YN6R44F5BM",
+      "views": 4,
+      "timestamp": 1798212484,
+      "duration_seconds": 104.0,
+      "title": "roxinhaclipes",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPWYKH4GVM4B8DWET8EZ9T8",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAPWYKH4GVM4B8DWET8EZ9T8",
+      "views": 2,
+      "timestamp": 1798212414,
+      "duration_seconds": 59.0,
+      "title": "roxinhaclipes",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPWWCPRYFCF9EVHBWDXVMW8",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAPWWCPRYFCF9EVHBWDXVMW8",
+      "views": 2,
+      "timestamp": 1798212334,
+      "duration_seconds": 90.0,
+      "title": "roxinhaclipes",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPZDJDT7GKMCZJ69C046XHP",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAPZDJDT7GKMCZJ69C046XHP",
+      "views": 2,
+      "timestamp": 1798214991,
+      "duration_seconds": 23.0,
+      "title": "...",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPYA9AZDJY4JXC0KZWXFNDM",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAPYA9AZDJY4JXC0KZWXFNDM",
+      "views": 2,
+      "timestamp": 1798213822,
+      "duration_seconds": 44.0,
+      "title": "...",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAPY6Y2MPXPKXACE0BVGD4XM",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAPY6Y2MPXPKXACE0BVGD4XM",
+      "views": 2,
+      "timestamp": 1798213706,
+      "duration_seconds": 15.0,
+      "title": "...",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
