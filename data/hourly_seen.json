@@ -486,7 +486,11 @@
     "clip_01MASR35T5EB2Q7WG3BY481636",
     "clip_01MASSGMCG6XSPH10F176ZG5X6",
     "clip_01MASRDW29MM5THHNK7RW6TNDV",
-    "clip_01MASXDAATERNX0NXCSVAKJXVC"
+    "clip_01MASXDAATERNX0NXCSVAKJXVC",
+    "clip_01MASY7802WM0EQ5YHPDCK1ZSC",
+    "clip_01MASYJMJ26DBEZT4PVWMHE4TE",
+    "clip_01MASYGHHRN3BJSX3WJDNN11FP",
+    "clip_01MASXQXHY7SKZHPK4767ME78Y"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -974,7 +978,11 @@
     "clip_01MASR35T5EB2Q7WG3BY481636",
     "clip_01MASSGMCG6XSPH10F176ZG5X6",
     "clip_01MASRDW29MM5THHNK7RW6TNDV",
-    "clip_01MASXDAATERNX0NXCSVAKJXVC"
+    "clip_01MASXDAATERNX0NXCSVAKJXVC",
+    "clip_01MASY7802WM0EQ5YHPDCK1ZSC",
+    "clip_01MASYJMJ26DBEZT4PVWMHE4TE",
+    "clip_01MASYGHHRN3BJSX3WJDNN11FP",
+    "clip_01MASXQXHY7SKZHPK4767ME78Y"
   ],
   "daily_dispatch": {
     "2026-12-13": 18,
@@ -990,129 +998,60 @@
     "2026-12-23": 27,
     "2026-12-24": 19,
     "2026-12-25": 28,
-    "2026-12-26": 12
+    "2026-12-26": 16
   },
   "last_batch": [
     {
-      "id": "clip_01MASVGWK1S0JMQQD5DK1D2CHG",
+      "id": "clip_01MASY7802WM0EQ5YHPDCK1ZSC",
       "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MASVGWK1S0JMQQD5DK1D2CHG",
-      "views": 8,
-      "timestamp": 1798311562,
-      "duration_seconds": 30.0,
-      "title": "kkkkkkkk",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MASS7SHDKVHXZ6ABYT1ZXFD4",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MASS7SHDKVHXZ6ABYT1ZXFD4",
+      "url": "https://kick.com/brabox/clips/clip_01MASY7802WM0EQ5YHPDCK1ZSC",
       "views": 7,
-      "timestamp": 1798309170,
-      "duration_seconds": 61.0,
-      "title": "roxinhaclipes",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MASR35T5EB2Q7WG3BY481636",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MASR35T5EB2Q7WG3BY481636",
-      "views": 6,
-      "timestamp": 1798307999,
-      "duration_seconds": 47.0,
-      "title": "hdfhghg",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MASSGMCG6XSPH10F176ZG5X6",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MASSGMCG6XSPH10F176ZG5X6",
-      "views": 4,
-      "timestamp": 1798309471,
-      "duration_seconds": 46.0,
-      "title": "kkkkkkkk",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MASRDW29MM5THHNK7RW6TNDV",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MASRDW29MM5THHNK7RW6TNDV",
-      "views": 4,
-      "timestamp": 1798308488,
+      "timestamp": 1798314391,
       "duration_seconds": 180.0,
-      "title": "Coringa desabafando sobre o premio Sobremundo!!",
+      "title": "MINUTOS DPS",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MASXDAATERNX0NXCSVAKJXVC",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MASXDAATERNX0NXCSVAKJXVC",
-      "views": 3,
-      "timestamp": 1798313550,
+      "id": "clip_01MASYJMJ26DBEZT4PVWMHE4TE",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MASYJMJ26DBEZT4PVWMHE4TE",
+      "views": 6,
+      "timestamp": 1798314781,
+      "duration_seconds": 25.0,
+      "title": "A CASEIRINHA DA CASA KKKKKKK",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MASYGHHRN3BJSX3WJDNN11FP",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MASYGHHRN3BJSX3WJDNN11FP",
+      "views": 6,
+      "timestamp": 1798314676,
       "duration_seconds": 30.0,
-      "title": "Coringa and his dog go for a Christmas swim",
+      "title": "´~~",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MASXQXHY7SKZHPK4767ME78Y",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MASXQXHY7SKZHPK4767ME78Y",
+      "views": 14,
+      "timestamp": 1798313924,
+      "duration_seconds": 117.0,
+      "title": "kkkkkkkkkkkk",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1798314276,
+  "last_batch_at": 1798326361,
   "moment_history": [
-    {
-      "id": "clip_01MA7Y6R93NXRE202JYD3HRX5N",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA7Y6R93NXRE202JYD3HRX5N",
-      "title": "clipei",
-      "views": 10,
-      "timestamp": 1797710448,
-      "duration_seconds": 75.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA85PXN0R2ZGR8ESHRA7ADHM",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA85PXN0R2ZGR8ESHRA7ADHM",
-      "title": "kkk",
-      "views": 24,
-      "timestamp": 1797718250,
-      "duration_seconds": 91.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MA84AQH9FTQ0GTKW2BY30M02",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MA84AQH9FTQ0GTKW2BY30M02",
-      "title": "ggggg",
-      "views": 12,
-      "timestamp": 1797716804,
-      "duration_seconds": 30.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
     {
       "id": "clip_01MA8HTZBBVFYXCNVGKCX03QRX",
       "channel": "allanstag",
@@ -2795,7 +2734,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MAP051909CW8TQ84XZAY1P0T",
       "title": "a",
-      "views": 16,
+      "views": 17,
       "timestamp": 1798182197,
       "duration_seconds": 80.0,
       "categories": [
@@ -2840,7 +2779,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MANV41PT4NVVCGTMRAHP3QK7",
       "title": ".",
-      "views": 16,
+      "views": 17,
       "timestamp": 1798176910,
       "duration_seconds": 180.0,
       "categories": [
@@ -2855,7 +2794,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAP55ABM33WWTC1RN8DVDP1E",
       "title": "FELIZ NATAL",
-      "views": 20,
+      "views": 23,
       "timestamp": 1798187460,
       "duration_seconds": 18.0,
       "categories": [
@@ -2915,7 +2854,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MAPX0VX5GGKD80YN6R44F5BM",
       "title": "roxinhaclipes",
-      "views": 26,
+      "views": 27,
       "timestamp": 1798212484,
       "duration_seconds": 104.0,
       "categories": [
@@ -3080,7 +3019,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAQ9WXVFJEV67Y05PZE4XDNK",
       "title": "W lição de moral",
-      "views": 17,
+      "views": 21,
       "timestamp": 1798225981,
       "duration_seconds": 99.0,
       "categories": [
@@ -3200,7 +3139,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MASD90V52VC4DB43T4XVESPF",
       "title": "fiuk desmaiou",
-      "views": 7,
+      "views": 15,
       "timestamp": 1798296613,
       "duration_seconds": 180.0,
       "categories": [
@@ -3230,7 +3169,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAS9JN1M3FNDM6JK0Z1MKSDT",
       "title": "taina contando spoiler de doomsday kkk",
-      "views": 16,
+      "views": 20,
       "timestamp": 1798292809,
       "duration_seconds": 62.0,
       "categories": [
@@ -3259,70 +3198,136 @@
       "id": "clip_01MASVGWK1S0JMQQD5DK1D2CHG",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MASVGWK1S0JMQQD5DK1D2CHG",
-      "views": 8,
+      "title": "kkkkkkkk",
+      "views": 10,
       "timestamp": 1798311562,
       "duration_seconds": 30.0,
-      "title": "kkkkkkkk",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MASS7SHDKVHXZ6ABYT1ZXFD4",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MASS7SHDKVHXZ6ABYT1ZXFD4",
+      "title": "roxinhaclipes",
       "views": 7,
       "timestamp": 1798309170,
       "duration_seconds": 61.0,
-      "title": "roxinhaclipes",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MASR35T5EB2Q7WG3BY481636",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MASR35T5EB2Q7WG3BY481636",
+      "title": "hdfhghg",
       "views": 6,
       "timestamp": 1798307999,
       "duration_seconds": 47.0,
-      "title": "hdfhghg",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MASSGMCG6XSPH10F176ZG5X6",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MASSGMCG6XSPH10F176ZG5X6",
+      "title": "kkkkkkkk",
       "views": 4,
       "timestamp": 1798309471,
       "duration_seconds": 46.0,
-      "title": "kkkkkkkk",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MASRDW29MM5THHNK7RW6TNDV",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MASRDW29MM5THHNK7RW6TNDV",
-      "views": 4,
+      "title": "Coringa desabafando sobre o premio Sobremundo!!",
+      "views": 9,
       "timestamp": 1798308488,
       "duration_seconds": 180.0,
-      "title": "Coringa desabafando sobre o premio Sobremundo!!",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MASXDAATERNX0NXCSVAKJXVC",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MASXDAATERNX0NXCSVAKJXVC",
-      "views": 3,
+      "title": "Coringa and his dog go for a Christmas swim",
+      "views": 4,
       "timestamp": 1798313550,
       "duration_seconds": 30.0,
-      "title": "Coringa and his dog go for a Christmas swim",
+      "categories": [
+        "IRL"
+      ],
+      "needs_content_review": true,
+      "age_restricted": false,
+      "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MASY7802WM0EQ5YHPDCK1ZSC",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MASY7802WM0EQ5YHPDCK1ZSC",
+      "views": 7,
+      "timestamp": 1798314391,
+      "duration_seconds": 180.0,
+      "title": "MINUTOS DPS",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MASYJMJ26DBEZT4PVWMHE4TE",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MASYJMJ26DBEZT4PVWMHE4TE",
+      "views": 6,
+      "timestamp": 1798314781,
+      "duration_seconds": 25.0,
+      "title": "A CASEIRINHA DA CASA KKKKKKK",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MASYGHHRN3BJSX3WJDNN11FP",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MASYGHHRN3BJSX3WJDNN11FP",
+      "views": 6,
+      "timestamp": 1798314676,
+      "duration_seconds": 30.0,
+      "title": "´~~",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MASXQXHY7SKZHPK4767ME78Y",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MASXQXHY7SKZHPK4767ME78Y",
+      "views": 14,
+      "timestamp": 1798313924,
+      "duration_seconds": 117.0,
+      "title": "kkkkkkkkkkkk",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
