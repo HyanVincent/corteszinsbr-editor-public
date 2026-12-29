@@ -531,7 +531,16 @@
     "clip_01MAYM4XNHAVK95S57NZCZAA3G",
     "clip_01MAYK4XSSA8QFA7K5TS0PKWS3",
     "clip_01MAYXZDX5M616RMEYNWNWHNV3",
-    "clip_01MAYV34QR1VCR99Q2C8YET8RH"
+    "clip_01MAYV34QR1VCR99Q2C8YET8RH",
+    "clip_01MAZF54M184GSH7E4R5G0807K",
+    "clip_01MAZJXKN66RHCXMC2MAD39RHE",
+    "clip_01MAZH5JRT7G9RNA60GRV4JNDN",
+    "clip_01MAZF07JJQ06XS1WGTWS96KR0",
+    "clip_01MAZRFMRVJQBA93R627GYMKXM",
+    "clip_01MAZECPG1HH12AMF59HT18C21",
+    "clip_01MAZCKFM0TNYSY2DV5HFXHSWQ",
+    "clip_01MAZPG4MGA37K3A1NPRDSXG5W",
+    "clip_01MAZSSW7V1N0P7NE561SEVNQZ"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -1064,7 +1073,16 @@
     "clip_01MAYM4XNHAVK95S57NZCZAA3G",
     "clip_01MAYK4XSSA8QFA7K5TS0PKWS3",
     "clip_01MAYXZDX5M616RMEYNWNWHNV3",
-    "clip_01MAYV34QR1VCR99Q2C8YET8RH"
+    "clip_01MAYV34QR1VCR99Q2C8YET8RH",
+    "clip_01MAZF54M184GSH7E4R5G0807K",
+    "clip_01MAZJXKN66RHCXMC2MAD39RHE",
+    "clip_01MAZH5JRT7G9RNA60GRV4JNDN",
+    "clip_01MAZF07JJQ06XS1WGTWS96KR0",
+    "clip_01MAZRFMRVJQBA93R627GYMKXM",
+    "clip_01MAZECPG1HH12AMF59HT18C21",
+    "clip_01MAZCKFM0TNYSY2DV5HFXHSWQ",
+    "clip_01MAZPG4MGA37K3A1NPRDSXG5W",
+    "clip_01MAZSSW7V1N0P7NE561SEVNQZ"
   ],
   "daily_dispatch": {
     "2026-12-15": 9,
@@ -1080,141 +1098,120 @@
     "2026-12-25": 28,
     "2026-12-26": 20,
     "2026-12-27": 30,
-    "2026-12-28": 7
+    "2026-12-28": 16
   },
   "last_batch": [
     {
-      "id": "clip_01MAYM4XNHAVK95S57NZCZAA3G",
+      "id": "clip_01MAZF54M184GSH7E4R5G0807K",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAYM4XNHAVK95S57NZCZAA3G",
+      "url": "https://kick.com/allanstag/clips/clip_01MAZF54M184GSH7E4R5G0807K",
       "views": 5,
-      "timestamp": 1798471593,
-      "duration_seconds": 109.0,
-      "title": "kk",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MAYK4XSSA8QFA7K5TS0PKWS3",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAYK4XSSA8QFA7K5TS0PKWS3",
-      "views": 4,
-      "timestamp": 1798470540,
-      "duration_seconds": 84.0,
-      "title": "roxinhaclipes",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MAYXZDX5M616RMEYNWNWHNV3",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAYXZDX5M616RMEYNWNWHNV3",
-      "views": 2,
-      "timestamp": 1798481892,
+      "timestamp": 1798499910,
       "duration_seconds": 180.0,
-      "title": "...",
+      "title": "misericordia",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MAYV34QR1VCR99Q2C8YET8RH",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAYV34QR1VCR99Q2C8YET8RH",
-      "views": 6,
-      "timestamp": 1798478895,
-      "duration_seconds": 30.0,
-      "title": "carro do coringadas",
+      "id": "clip_01MAZJXKN66RHCXMC2MAD39RHE",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAZJXKN66RHCXMC2MAD39RHE",
+      "views": 3,
+      "timestamp": 1798504054,
+      "duration_seconds": 180.0,
+      "title": "Coringa na REZENHA DOS PATETAS 1.0",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
-    }
-  ],
-  "last_batch_at": 1798484889,
-  "moment_history": [
-    {
-      "id": "clip_01MAD90VTMZQGYSBS3T17T8183",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAD90VTMZQGYSBS3T17T8183",
-      "title": "Jesus cristo?",
-      "views": 12,
-      "timestamp": 1797889559,
-      "duration_seconds": 135.0,
-      "categories": [
-        "League of Legends"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
     },
     {
-      "id": "clip_01MAD9866GC19WCCVYHZ45SKC3",
+      "id": "clip_01MAZH5JRT7G9RNA60GRV4JNDN",
       "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAD9866GC19WCCVYHZ45SKC3",
-      "title": "Sao jorge",
-      "views": 7,
-      "timestamp": 1797889751,
-      "duration_seconds": 58.0,
-      "categories": [
-        "League of Legends"
-      ],
+      "url": "https://kick.com/allanstag/clips/clip_01MAZH5JRT7G9RNA60GRV4JNDN",
+      "views": 3,
+      "timestamp": 1798502193,
+      "duration_seconds": 180.0,
+      "title": "coringa e a banda patetas",
+      "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
+      "auto_published": false
     },
     {
-      "id": "clip_01MADN8TGA4FA6T7JG8GX214N3",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MADN8TGA4FA6T7JG8GX214N3",
-      "title": "kishow de inteligencia allan",
-      "views": 15,
-      "timestamp": 1797902371,
-      "duration_seconds": 175.0,
-      "categories": [
-        "League of Legends"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MADMYJR9SHEH7GD0SQQE71TM",
+      "id": "clip_01MAZF07JJQ06XS1WGTWS96KR0",
       "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MADMYJR9SHEH7GD0SQQE71TM",
-      "views": 6,
-      "timestamp": 1797902001,
-      "duration_seconds": 30.0,
+      "url": "https://kick.com/brabox/clips/clip_01MAZF07JJQ06XS1WGTWS96KR0",
+      "views": 4,
+      "timestamp": 1798499787,
+      "duration_seconds": 28.0,
+      "title": "Mensagem do brabox para o refem",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZRFMRVJQBA93R627GYMKXM",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAZRFMRVJQBA93R627GYMKXM",
+      "views": 3,
+      "timestamp": 1798509815,
+      "duration_seconds": 108.0,
+      "title": "treta refem",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZECPG1HH12AMF59HT18C21",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAZECPG1HH12AMF59HT18C21",
+      "views": 2,
+      "timestamp": 1798499101,
+      "duration_seconds": 180.0,
       "title": "a",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MADNQA3S97RYC5J8ZE64KQDP",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MADNQA3S97RYC5J8ZE64KQDP",
-      "views": 2,
-      "timestamp": 1797902825,
-      "duration_seconds": 109.0,
-      "title": "1",
+      "id": "clip_01MAZCKFM0TNYSY2DV5HFXHSWQ",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAZCKFM0TNYSY2DV5HFXHSWQ",
+      "views": 9,
+      "timestamp": 1798497271,
+      "duration_seconds": 30.0,
+      "title": "Coringa se emociona com Skyline no Japão",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
     {
-      "id": "clip_01MADNSXZJV4SQ7P8Y2K3N9ARD",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MADNSXZJV4SQ7P8Y2K3N9ARD",
-      "views": 1,
-      "timestamp": 1797902900,
-      "duration_seconds": 103.0,
-      "title": ".....",
+      "id": "clip_01MAZPG4MGA37K3A1NPRDSXG5W",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAZPG4MGA37K3A1NPRDSXG5W",
+      "views": 3,
+      "timestamp": 1798507605,
+      "duration_seconds": 55.0,
+      "title": "w",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     },
+    {
+      "id": "clip_01MAZSSW7V1N0P7NE561SEVNQZ",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAZSSW7V1N0P7NE561SEVNQZ",
+      "views": 2,
+      "timestamp": 1798511092,
+      "duration_seconds": 180.0,
+      "title": "maesa",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    }
+  ],
+  "last_batch_at": 1798511235,
+  "moment_history": [
     {
       "id": "clip_01MAE6ES6TJN2SZ4095E0KZH61",
       "channel": "brabox",
@@ -3254,7 +3251,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MAWZV1B2PD1CCEARRPF6QVWS",
       "title": "kkkkkkkkkkkkkkkkkkkkkkk",
-      "views": 9,
+      "views": 16,
       "timestamp": 1798416760,
       "duration_seconds": 19.0,
       "categories": [
@@ -3299,7 +3296,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAX2J1C8HVK7EDYJCTE0122X",
       "title": "Escolhas das tatuagens",
-      "views": 12,
+      "views": 14,
       "timestamp": 1798419601,
       "duration_seconds": 90.0,
       "categories": [
@@ -3314,7 +3311,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAX16X96AF52GBKT9NSKYZTZ",
       "title": "o cara venceu",
-      "views": 9,
+      "views": 13,
       "timestamp": 1798418182,
       "duration_seconds": 180.0,
       "categories": [
@@ -3329,7 +3326,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAXN80CJE1YJ63W8FYT4AC32",
       "title": "CORINGA TOMANDO LARANJADA NA CARA",
-      "views": 21,
+      "views": 31,
       "timestamp": 1798439191,
       "duration_seconds": 81.0,
       "categories": [
@@ -3344,7 +3341,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAXG46QWH1ST29W9HJBEKC0R",
       "title": "CORINGA COMPRANDO UM R34",
-      "views": 4,
+      "views": 5,
       "timestamp": 1798433843,
       "duration_seconds": 180.0,
       "categories": [
@@ -3359,7 +3356,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAXK6BY6SNWTHJWW1PTCXJR7",
       "title": "LIGANDO O CARRO",
-      "views": 3,
+      "views": 8,
       "timestamp": 1798437044,
       "duration_seconds": 58.0,
       "categories": [
@@ -3373,46 +3370,166 @@
       "id": "clip_01MAYM4XNHAVK95S57NZCZAA3G",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAYM4XNHAVK95S57NZCZAA3G",
+      "title": "kk",
       "views": 5,
       "timestamp": 1798471593,
       "duration_seconds": 109.0,
-      "title": "kk",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAYK4XSSA8QFA7K5TS0PKWS3",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAYK4XSSA8QFA7K5TS0PKWS3",
-      "views": 4,
+      "title": "roxinhaclipes",
+      "views": 5,
       "timestamp": 1798470540,
       "duration_seconds": 84.0,
-      "title": "roxinhaclipes",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAYXZDX5M616RMEYNWNWHNV3",
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MAYXZDX5M616RMEYNWNWHNV3",
-      "views": 2,
+      "title": "...",
+      "views": 3,
       "timestamp": 1798481892,
       "duration_seconds": 180.0,
-      "title": "...",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MAYV34QR1VCR99Q2C8YET8RH",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MAYV34QR1VCR99Q2C8YET8RH",
-      "views": 6,
+      "title": "carro do coringadas",
+      "views": 15,
       "timestamp": 1798478895,
       "duration_seconds": 30.0,
-      "title": "carro do coringadas",
+      "categories": [
+        "IRL"
+      ],
+      "needs_content_review": true,
+      "age_restricted": false,
+      "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MAZF54M184GSH7E4R5G0807K",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAZF54M184GSH7E4R5G0807K",
+      "views": 5,
+      "timestamp": 1798499910,
+      "duration_seconds": 180.0,
+      "title": "misericordia",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZJXKN66RHCXMC2MAD39RHE",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAZJXKN66RHCXMC2MAD39RHE",
+      "views": 3,
+      "timestamp": 1798504054,
+      "duration_seconds": 180.0,
+      "title": "Coringa na REZENHA DOS PATETAS 1.0",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZH5JRT7G9RNA60GRV4JNDN",
+      "channel": "allanstag",
+      "url": "https://kick.com/allanstag/clips/clip_01MAZH5JRT7G9RNA60GRV4JNDN",
+      "views": 3,
+      "timestamp": 1798502193,
+      "duration_seconds": 180.0,
+      "title": "coringa e a banda patetas",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZF07JJQ06XS1WGTWS96KR0",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAZF07JJQ06XS1WGTWS96KR0",
+      "views": 4,
+      "timestamp": 1798499787,
+      "duration_seconds": 28.0,
+      "title": "Mensagem do brabox para o refem",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZRFMRVJQBA93R627GYMKXM",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAZRFMRVJQBA93R627GYMKXM",
+      "views": 3,
+      "timestamp": 1798509815,
+      "duration_seconds": 108.0,
+      "title": "treta refem",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZECPG1HH12AMF59HT18C21",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MAZECPG1HH12AMF59HT18C21",
+      "views": 2,
+      "timestamp": 1798499101,
+      "duration_seconds": 180.0,
+      "title": "a",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZCKFM0TNYSY2DV5HFXHSWQ",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAZCKFM0TNYSY2DV5HFXHSWQ",
+      "views": 9,
+      "timestamp": 1798497271,
+      "duration_seconds": 30.0,
+      "title": "Coringa se emociona com Skyline no Japão",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZPG4MGA37K3A1NPRDSXG5W",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAZPG4MGA37K3A1NPRDSXG5W",
+      "views": 3,
+      "timestamp": 1798507605,
+      "duration_seconds": 55.0,
+      "title": "w",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MAZSSW7V1N0P7NE561SEVNQZ",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MAZSSW7V1N0P7NE561SEVNQZ",
+      "views": 2,
+      "timestamp": 1798511092,
+      "duration_seconds": 180.0,
+      "title": "maesa",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
