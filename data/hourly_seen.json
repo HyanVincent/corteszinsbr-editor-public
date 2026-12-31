@@ -559,7 +559,10 @@
     "clip_01MB3QPYPBFHNMVSSY651A879G",
     "clip_01MB3V5FNP2M8E6S2GBSQ537E9",
     "clip_01MB3XM3PBXNKYE4SR8RB889XR",
-    "clip_01MB3XWD73FTBKGAJDZXJWCEAZ"
+    "clip_01MB3XWD73FTBKGAJDZXJWCEAZ",
+    "clip_01MB4NP1N7A89MH2M6C58X4CT9",
+    "clip_01MB4NZNN21312FSA71NMYN5K9",
+    "clip_01MB4NVN204S5JR77JD53JRSGN"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -1120,7 +1123,10 @@
     "clip_01MB3QPYPBFHNMVSSY651A879G",
     "clip_01MB3V5FNP2M8E6S2GBSQ537E9",
     "clip_01MB3XM3PBXNKYE4SR8RB889XR",
-    "clip_01MB3XWD73FTBKGAJDZXJWCEAZ"
+    "clip_01MB3XWD73FTBKGAJDZXJWCEAZ",
+    "clip_01MB4NP1N7A89MH2M6C58X4CT9",
+    "clip_01MB4NZNN21312FSA71NMYN5K9",
+    "clip_01MB4NVN204S5JR77JD53JRSGN"
   ],
   "daily_dispatch": {
     "2026-12-17": 26,
@@ -1136,204 +1142,48 @@
     "2026-12-27": 30,
     "2026-12-28": 16,
     "2026-12-29": 8,
-    "2026-12-30": 11
+    "2026-12-30": 14
   },
   "last_batch": [
     {
-      "id": "clip_01MB3QYHAQA4WK4EHJCN0CM1SY",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MB3QYHAQA4WK4EHJCN0CM1SY",
-      "views": 4,
-      "timestamp": 1798643361,
-      "duration_seconds": 180.0,
-      "title": "kkkkk",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MB3QWD3K4M855KEPPKFF0C00",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MB3QWD3K4M855KEPPKFF0C00",
-      "views": 4,
-      "timestamp": 1798643275,
-      "duration_seconds": 180.0,
-      "title": "esse e bom",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MB3QPYPBFHNMVSSY651A879G",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MB3QPYPBFHNMVSSY651A879G",
-      "views": 1,
-      "timestamp": 1798643118,
-      "duration_seconds": 180.0,
-      "title": "raspo cabeça",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MB3V5FNP2M8E6S2GBSQ537E9",
+      "id": "clip_01MB4NP1N7A89MH2M6C58X4CT9",
       "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MB3V5FNP2M8E6S2GBSQ537E9",
-      "views": 4,
-      "timestamp": 1798646783,
-      "duration_seconds": 180.0,
-      "title": "Coringa no Japao",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MB3XM3PBXNKYE4SR8RB889XR",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MB3XM3PBXNKYE4SR8RB889XR",
-      "views": 3,
-      "timestamp": 1798649342,
-      "duration_seconds": 150.0,
-      "title": "Coringa no Japao parte 3",
-      "rule": "highest_views_created_last_hour",
-      "needs_content_review": true,
-      "auto_published": false
-    },
-    {
-      "id": "clip_01MB3XWD73FTBKGAJDZXJWCEAZ",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MB3XWD73FTBKGAJDZXJWCEAZ",
+      "url": "https://kick.com/coringa/clips/clip_01MB4NP1N7A89MH2M6C58X4CT9",
       "views": 2,
-      "timestamp": 1798649830,
+      "timestamp": 1798674520,
       "duration_seconds": 180.0,
-      "title": "Coringa no Japao neve",
+      "title": "4",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MB4NZNN21312FSA71NMYN5K9",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MB4NZNN21312FSA71NMYN5K9",
+      "views": 0,
+      "timestamp": 1798674836,
+      "duration_seconds": 180.0,
+      "title": "6",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MB4NVN204S5JR77JD53JRSGN",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MB4NVN204S5JR77JD53JRSGN",
+      "views": 0,
+      "timestamp": 1798674706,
+      "duration_seconds": 180.0,
+      "title": "5",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
     }
   ],
-  "last_batch_at": 1798656258,
+  "last_batch_at": 1798675724,
   "moment_history": [
-    {
-      "id": "clip_01MAJA2QBAWD0S7WASXWDFZQ0B",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAJA2QBAWD0S7WASXWDFZQ0B",
-      "title": "K",
-      "views": 6,
-      "timestamp": 1798058391,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJC6S7FYZ35M8BZ5ATSETN0",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAJC6S7FYZ35M8BZ5ATSETN0",
-      "title": "K",
-      "views": 5,
-      "timestamp": 1798060616,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJ973PY4Z6BEJQT5V9R7EXC",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MAJ973PY4Z6BEJQT5V9R7EXC",
-      "title": "brabo",
-      "views": 4,
-      "timestamp": 1798057467,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJ709YR1F5DX237Q6TSEWZ4",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MAJ709YR1F5DX237Q6TSEWZ4",
-      "title": "brabo",
-      "views": 6,
-      "timestamp": 1798055148,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJ92BJPMTJKHNY3GWRF34K6",
-      "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MAJ92BJPMTJKHNY3GWRF34K6",
-      "title": "brabo",
-      "views": 4,
-      "timestamp": 1798057311,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJC323Q3ABMB9CBGQ2BK4PQ",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAJC323Q3ABMB9CBGQ2BK4PQ",
-      "title": "nao quero virar clt",
-      "views": 5,
-      "timestamp": 1798060486,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJC5YTPNXJ1FMJD7GG4R5SG",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAJC5YTPNXJ1FMJD7GG4R5SG",
-      "title": "mundo desgraçad",
-      "views": 3,
-      "timestamp": 1798060588,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJBYKCD5H9BKHHWVCFYJ5JC",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAJBYKCD5H9BKHHWVCFYJ5JC",
-      "title": "react",
-      "views": 2,
-      "timestamp": 1798060340,
-      "duration_seconds": 180.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
     {
       "id": "clip_01MAJTCKKY2QDHSTTVEBQG77D1",
       "channel": "allanstag",
@@ -1344,36 +1194,6 @@
       "duration_seconds": 180.0,
       "categories": [
         "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJM17KH3MEYAV96R1D7J8FM",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAJM17KH3MEYAV96R1D7J8FM",
-      "title": "Montanha-russa com Coringa no Japão",
-      "views": 10,
-      "timestamp": 1798068824,
-      "duration_seconds": 30.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAJNPA5P4MV0WSA9H1H03A64",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAJNPA5P4MV0WSA9H1H03A64",
-      "title": "Coringa e o desafio do snowboard no Japão",
-      "views": 8,
-      "timestamp": 1798070568,
-      "duration_seconds": 30.0,
-      "categories": [
-        "IRL"
       ],
       "needs_content_review": true,
       "age_restricted": false,
@@ -3190,7 +3010,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MB2EWYCR7H2ENZ08EDGR1A4E",
       "title": "viaajando",
-      "views": 5,
+      "views": 6,
       "timestamp": 1798600312,
       "duration_seconds": 180.0,
       "categories": [
@@ -3205,7 +3025,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MB377XZQWYGMYPEPWVZEVBJA",
       "title": "Brabox 07:36:48-07:37:33",
-      "views": 12,
+      "views": 14,
       "timestamp": 1798625844,
       "duration_seconds": 46.0,
       "categories": [
@@ -3249,70 +3069,124 @@
       "id": "clip_01MB3QYHAQA4WK4EHJCN0CM1SY",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MB3QYHAQA4WK4EHJCN0CM1SY",
-      "views": 4,
+      "title": "kkkkk",
+      "views": 5,
       "timestamp": 1798643361,
       "duration_seconds": 180.0,
-      "title": "kkkkk",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MB3QWD3K4M855KEPPKFF0C00",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MB3QWD3K4M855KEPPKFF0C00",
+      "title": "esse e bom",
       "views": 4,
       "timestamp": 1798643275,
       "duration_seconds": 180.0,
-      "title": "esse e bom",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MB3QPYPBFHNMVSSY651A879G",
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MB3QPYPBFHNMVSSY651A879G",
+      "title": "raspo cabeça",
       "views": 1,
       "timestamp": 1798643118,
       "duration_seconds": 180.0,
-      "title": "raspo cabeça",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MB3V5FNP2M8E6S2GBSQ537E9",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MB3V5FNP2M8E6S2GBSQ537E9",
-      "views": 4,
+      "title": "Coringa no Japao",
+      "views": 5,
       "timestamp": 1798646783,
       "duration_seconds": 180.0,
-      "title": "Coringa no Japao",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MB3XM3PBXNKYE4SR8RB889XR",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MB3XM3PBXNKYE4SR8RB889XR",
-      "views": 3,
+      "title": "Coringa no Japao parte 3",
+      "views": 4,
       "timestamp": 1798649342,
       "duration_seconds": 150.0,
-      "title": "Coringa no Japao parte 3",
-      "rule": "highest_views_created_last_hour",
+      "categories": [
+        "IRL"
+      ],
       "needs_content_review": true,
-      "auto_published": false
+      "age_restricted": false,
+      "discovered_from": "date/day"
     },
     {
       "id": "clip_01MB3XWD73FTBKGAJDZXJWCEAZ",
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MB3XWD73FTBKGAJDZXJWCEAZ",
-      "views": 2,
+      "title": "Coringa no Japao neve",
+      "views": 4,
       "timestamp": 1798649830,
       "duration_seconds": 180.0,
-      "title": "Coringa no Japao neve",
+      "categories": [
+        "IRL"
+      ],
+      "needs_content_review": true,
+      "age_restricted": false,
+      "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MB4NP1N7A89MH2M6C58X4CT9",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MB4NP1N7A89MH2M6C58X4CT9",
+      "views": 2,
+      "timestamp": 1798674520,
+      "duration_seconds": 180.0,
+      "title": "4",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MB4NZNN21312FSA71NMYN5K9",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MB4NZNN21312FSA71NMYN5K9",
+      "views": 0,
+      "timestamp": 1798674836,
+      "duration_seconds": 180.0,
+      "title": "6",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MB4NVN204S5JR77JD53JRSGN",
+      "channel": "coringa",
+      "url": "https://kick.com/coringa/clips/clip_01MB4NVN204S5JR77JD53JRSGN",
+      "views": 0,
+      "timestamp": 1798674706,
+      "duration_seconds": 180.0,
+      "title": "5",
       "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
       "auto_published": false
