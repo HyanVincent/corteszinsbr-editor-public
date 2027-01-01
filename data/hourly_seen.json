@@ -570,7 +570,9 @@
     "clip_01MB6WNSZJV025XF6Y5HFVZ7JR",
     "clip_01MB6WC2DP8A5RV1M0C93ZS163",
     "clip_01MB6W5WEXF5KXEGM27RKS1AFH",
-    "clip_01MB7FHA1A5CQ6CFEHK0K2YD70"
+    "clip_01MB7FHA1A5CQ6CFEHK0K2YD70",
+    "clip_01MB9S558JMZMMN0PPBC9695ES",
+    "clip_01MB9RHZB8BV8V27P4R6GP5M1R"
   ],
   "dispatched_ids": [
     "clip_01M8549EKAG33D916X1PRHFRFF",
@@ -1142,10 +1144,11 @@
     "clip_01MB6WNSZJV025XF6Y5HFVZ7JR",
     "clip_01MB6WC2DP8A5RV1M0C93ZS163",
     "clip_01MB6W5WEXF5KXEGM27RKS1AFH",
-    "clip_01MB7FHA1A5CQ6CFEHK0K2YD70"
+    "clip_01MB7FHA1A5CQ6CFEHK0K2YD70",
+    "clip_01MB9S558JMZMMN0PPBC9695ES",
+    "clip_01MB9RHZB8BV8V27P4R6GP5M1R"
   ],
   "daily_dispatch": {
-    "2026-12-18": 34,
     "2026-12-19": 26,
     "2026-12-20": 24,
     "2026-12-21": 18,
@@ -1158,116 +1161,37 @@
     "2026-12-28": 16,
     "2026-12-29": 8,
     "2026-12-30": 14,
-    "2026-12-31": 8
+    "2026-12-31": 8,
+    "2027-01-01": 2
   },
-  "last_batch": [],
-  "last_batch_at": 1798827337,
-  "moment_history": [
+  "last_batch": [
     {
-      "id": "clip_01MAQDDJ0B3K1JSFBZD71B3CK7",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAQDDJ0B3K1JSFBZD71B3CK7",
-      "title": "gyu",
-      "views": 5,
-      "timestamp": 1798229697,
-      "duration_seconds": 32.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAQCGJMZWSBT6ZCK96CPYVZV",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAQCGJMZWSBT6ZCK96CPYVZV",
-      "title": "tgedtgy",
-      "views": 5,
-      "timestamp": 1798228760,
-      "duration_seconds": 50.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAQBSYCY2EQHWY47TMNV99C7",
-      "channel": "allanstag",
-      "url": "https://kick.com/allanstag/clips/clip_01MAQBSYCY2EQHWY47TMNV99C7",
-      "title": "líop",
-      "views": 2,
-      "timestamp": 1798227999,
-      "duration_seconds": 45.0,
-      "categories": [
-        "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAQJ7TC6R2YXJTDAPRKN44H7",
+      "id": "clip_01MB9S558JMZMMN0PPBC9695ES",
       "channel": "brabox",
-      "url": "https://kick.com/brabox/clips/clip_01MAQJ7TC6R2YXJTDAPRKN44H7",
-      "title": ".",
-      "views": 14,
-      "timestamp": 1798234749,
-      "duration_seconds": 101.0,
-      "categories": [
-        "Just Chatting"
-      ],
+      "url": "https://kick.com/brabox/clips/clip_01MB9S558JMZMMN0PPBC9695ES",
+      "views": 5,
+      "timestamp": 1798845945,
+      "duration_seconds": 30.0,
+      "title": "Brabox vê o celular quebrado no leilão",
+      "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
+      "auto_published": false
     },
     {
-      "id": "clip_01MAQD8RNNZFN4EHAMS4PAM12H",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAQD8RNNZFN4EHAMS4PAM12H",
-      "title": "Brabox revelando o seu novo carro",
-      "views": 10,
-      "timestamp": 1798229638,
-      "duration_seconds": 95.0,
-      "categories": [
-        "IRL"
-      ],
+      "id": "clip_01MB9RHZB8BV8V27P4R6GP5M1R",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MB9RHZB8BV8V27P4R6GP5M1R",
+      "views": 4,
+      "timestamp": 1798845572,
+      "duration_seconds": 30.0,
+      "title": "Brabox sem carro e sem celular no Japão",
+      "rule": "highest_views_created_last_hour",
       "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAQ9WXVFJEV67Y05PZE4XDNK",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAQ9WXVFJEV67Y05PZE4XDNK",
-      "title": "W lição de moral",
-      "views": 21,
-      "timestamp": 1798225981,
-      "duration_seconds": 99.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAQ8B05FN4YDYC0PSCHM6AS7",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAQ8B05FN4YDYC0PSCHM6AS7",
-      "title": "11",
-      "views": 6,
-      "timestamp": 1798224346,
-      "duration_seconds": 16.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
+      "auto_published": false
+    }
+  ],
+  "last_batch_at": 1798847463,
+  "moment_history": [
     {
       "id": "clip_01MAQV2CV3X4AP88H5CN61TWDR",
       "channel": "brabox",
@@ -1278,36 +1202,6 @@
       "duration_seconds": 60.0,
       "categories": [
         "Just Chatting"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAQMP7P89RS20AFTH8SYW23H",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAQMP7P89RS20AFTH8SYW23H",
-      "title": "kkkk",
-      "views": 11,
-      "timestamp": 1798237276,
-      "duration_seconds": 180.0,
-      "categories": [
-        "IRL"
-      ],
-      "needs_content_review": true,
-      "age_restricted": false,
-      "discovered_from": "date/day"
-    },
-    {
-      "id": "clip_01MAQRQ21BQDJ7CEYEJNS5Q8DV",
-      "channel": "coringa",
-      "url": "https://kick.com/coringa/clips/clip_01MAQRQ21BQDJ7CEYEJNS5Q8DV",
-      "title": "Coringa encontra um carro tunado no Japão",
-      "views": 11,
-      "timestamp": 1798241532,
-      "duration_seconds": 30.0,
-      "categories": [
-        "IRL"
       ],
       "needs_content_review": true,
       "age_restricted": false,
@@ -2641,7 +2535,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MB64YNJDT99DQEDHE4Y17H9H",
       "title": "kk",
-      "views": 5,
+      "views": 6,
       "timestamp": 1798724085,
       "duration_seconds": 180.0,
       "categories": [
@@ -2656,7 +2550,7 @@
       "channel": "allanstag",
       "url": "https://kick.com/allanstag/clips/clip_01MB68ZRPD6WJPVRDPBBCS1A63",
       "title": "allan",
-      "views": 3,
+      "views": 4,
       "timestamp": 1798728497,
       "duration_seconds": 63.0,
       "categories": [
@@ -2686,7 +2580,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MB6WNSZJV025XF6Y5HFVZ7JR",
       "title": "montanha russa",
-      "views": 28,
+      "views": 40,
       "timestamp": 1798749143,
       "duration_seconds": 180.0,
       "categories": [
@@ -2716,7 +2610,7 @@
       "channel": "coringa",
       "url": "https://kick.com/coringa/clips/clip_01MB6W5WEXF5KXEGM27RKS1AFH",
       "title": "o brabox",
-      "views": 5,
+      "views": 7,
       "timestamp": 1798748520,
       "duration_seconds": 180.0,
       "categories": [
@@ -2731,7 +2625,7 @@
       "channel": "brabox",
       "url": "https://kick.com/brabox/clips/clip_01MB7FHA1A5CQ6CFEHK0K2YD70",
       "title": "memória",
-      "views": 14,
+      "views": 26,
       "timestamp": 1798768763,
       "duration_seconds": 50.0,
       "categories": [
@@ -2740,6 +2634,30 @@
       "needs_content_review": true,
       "age_restricted": false,
       "discovered_from": "date/day"
+    },
+    {
+      "id": "clip_01MB9S558JMZMMN0PPBC9695ES",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MB9S558JMZMMN0PPBC9695ES",
+      "views": 5,
+      "timestamp": 1798845945,
+      "duration_seconds": 30.0,
+      "title": "Brabox vê o celular quebrado no leilão",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
+    },
+    {
+      "id": "clip_01MB9RHZB8BV8V27P4R6GP5M1R",
+      "channel": "brabox",
+      "url": "https://kick.com/brabox/clips/clip_01MB9RHZB8BV8V27P4R6GP5M1R",
+      "views": 4,
+      "timestamp": 1798845572,
+      "duration_seconds": 30.0,
+      "title": "Brabox sem carro e sem celular no Japão",
+      "rule": "highest_views_created_last_hour",
+      "needs_content_review": true,
+      "auto_published": false
     }
   ]
 }
